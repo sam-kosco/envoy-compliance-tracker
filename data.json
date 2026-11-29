@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T09:07:32.958391+00:00",
+  "generated": "2026-11-29T10:08:05.947470+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -366,12 +366,12 @@
     },
     {
       "tail": "N233NN",
-      "lastService": "2026-11-24",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-24",
       "lastED2": "2026-10-17",
-      "lastIHC": "2026-11-24",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 25,
       "ED2": 17
     },
@@ -410,12 +410,12 @@
     },
     {
       "tail": "N237NN",
-      "lastService": "2026-11-19",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-06",
       "lastED2": "2026-11-06",
-      "lastIHC": "2026-11-19",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 7,
       "ED2": 37
     },
@@ -1642,12 +1642,12 @@
     },
     {
       "tail": "N354CG",
-      "lastService": "2026-10-31",
+      "lastService": "2026-11-28",
       "lastED1": "2026-10-25",
       "lastED2": "2026-09-28",
-      "lastIHC": "2026-10-31",
+      "lastIHC": "2026-11-28",
       "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
+      "lastTech": "Aunyae Morrison",
       "ED1": -5,
       "ED2": -2
     },
@@ -2093,14 +2093,14 @@
     },
     {
       "tail": "N791DK",
-      "lastService": "2026-11-26",
-      "lastED1": "2026-10-23",
-      "lastED2": "2026-09-22",
-      "lastIHC": "2026-11-26",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": -7,
-      "ED2": -8
+      "lastService": "2026-11-28",
+      "lastED1": "2026-11-28",
+      "lastED2": "2026-11-28",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N792JB",
@@ -2275,6 +2275,33 @@
       "ED2": 0
     },
     {
+      "tail": "N791DK",
+      "date": "2026-11-28",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N233NN",
+      "date": "2026-11-28",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N237NN",
+      "date": "2026-11-28",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N267NN",
       "date": "2026-11-28",
       "name": "Aunyae Morrison",
@@ -2317,6 +2344,15 @@
       "location": "DFW",
       "IHC": 1,
       "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N354CG",
+      "date": "2026-11-28",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
       "ED2": 0
     },
     {

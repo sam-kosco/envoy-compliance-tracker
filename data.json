@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T10:08:05.947470+00:00",
+  "generated": "2026-11-29T11:07:34.477762+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -432,12 +432,12 @@
     },
     {
       "tail": "N239NN",
-      "lastService": "2026-11-26",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-18",
       "lastED2": "2026-11-05",
-      "lastIHC": "2026-11-26",
+      "lastIHC": "2026-11-28",
       "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastTech": "Damian Utley",
       "ED1": 19,
       "ED2": 36
     },
@@ -487,23 +487,23 @@
     },
     {
       "tail": "N244NN",
-      "lastService": "2026-11-23",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-16",
       "lastED2": "2026-11-16",
-      "lastIHC": "2026-11-23",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 17,
       "ED2": 47
     },
     {
       "tail": "N245NN",
-      "lastService": "2026-11-22",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-22",
       "lastED2": "2026-11-22",
-      "lastIHC": "2026-11-22",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 23,
       "ED2": 53
     },
@@ -685,12 +685,12 @@
     },
     {
       "tail": "N262NN",
-      "lastService": "2026-11-27",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-01",
       "lastED2": "2026-10-03",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 2,
       "ED2": 3
     },
@@ -817,12 +817,12 @@
     },
     {
       "tail": "N274NN",
-      "lastService": "2026-11-27",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-08",
       "lastED2": "2026-10-16",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 9,
       "ED2": 16
     },
@@ -1279,12 +1279,12 @@
     },
     {
       "tail": "N321JS",
-      "lastService": "2026-11-24",
+      "lastService": "2026-11-28",
       "lastED1": "2026-11-02",
       "lastED2": "2026-11-02",
-      "lastIHC": "2026-11-24",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-11-28",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 3,
       "ED2": 33
     },
@@ -1532,13 +1532,13 @@
     },
     {
       "tail": "N343JS",
-      "lastService": "2026-11-24",
-      "lastED1": "2026-10-21",
+      "lastService": "2026-11-28",
+      "lastED1": "2026-11-28",
       "lastED2": "2026-11-07",
-      "lastIHC": "2026-11-24",
-      "lastLocation": "SGF",
-      "lastTech": "Steven Wilson",
-      "ED1": -9,
+      "lastIHC": "2026-11-28",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
+      "ED1": 29,
       "ED2": 38
     },
     {
@@ -2302,6 +2302,60 @@
       "ED2": 0
     },
     {
+      "tail": "N274NN",
+      "date": "2026-11-28",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N244NN",
+      "date": "2026-11-28",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N239NN",
+      "date": "2026-11-28",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N262NN",
+      "date": "2026-11-28",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N245NN",
+      "date": "2026-11-28",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N343JS",
+      "date": "2026-11-28",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
       "tail": "N267NN",
       "date": "2026-11-28",
       "name": "Aunyae Morrison",
@@ -2348,6 +2402,15 @@
     },
     {
       "tail": "N354CG",
+      "date": "2026-11-28",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N321JS",
       "date": "2026-11-28",
       "name": "Aunyae Morrison",
       "location": "DFW",

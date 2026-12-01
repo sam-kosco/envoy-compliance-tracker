@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T12:08:14.391632+00:00",
+  "generated": "2026-12-01T18:07:25.041454+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -223,12 +223,12 @@
     },
     {
       "tail": "N220NN",
-      "lastService": "2026-11-17",
+      "lastService": "2026-11-30",
       "lastED1": "2026-11-17",
       "lastED2": "2026-10-16",
-      "lastIHC": "2026-11-17",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-11-30",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 16,
       "ED2": 14
     },
@@ -2404,6 +2404,15 @@
     },
     {
       "tail": "N282NN",
+      "date": "2026-11-30",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N220NN",
       "date": "2026-11-30",
       "name": "Damian Utley",
       "location": "LIT",

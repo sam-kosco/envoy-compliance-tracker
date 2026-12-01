@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T03:01:18.770391+00:00",
+  "generated": "2026-12-01T04:01:40.617925+00:00",
   "planes": [
     {
       "tail": "N351DC",
@@ -279,13 +279,20 @@
     },
     {
       "tail": "N830BS",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 6,
-      "lastClean": "2026-11-25",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-01",
       "lastLocation": "KYIP",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_bf383da11d524e2fb7a5581e926fd677",
+          "date": "2026-12-01",
+          "location": "KYIP",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/fedbafb55aadc5fca02d487f6aca90f3a24930cb5d8f1edb8234cd2352bbf8b6"
+        },
         {
           "audit_id": "audit_0fbd404e80544300b4a20c50674f7e11",
           "date": "2026-11-25",
@@ -313,13 +320,6 @@
           "location": "KYIP",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/201d79e8a991fb7c64aa0db9f5cb53eb2400c70fc6d168c3ca5f692a1e865bec"
-        },
-        {
-          "audit_id": "audit_fd18a9c4a92a4004a94172fb7844b57a",
-          "date": "2026-11-03",
-          "location": "KYIP",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/24330ac599691e3075622e99f0c0770cc2e3089e06fec34c5d5297d932fe5d50"
         }
       ]
     },
@@ -1475,13 +1475,20 @@
     },
     {
       "tail": "N123TV",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 6,
-      "lastClean": "2026-11-25",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-01",
       "lastLocation": "KYIP",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_14b44aedc69b4dfbadb117874483419f",
+          "date": "2026-12-01",
+          "location": "KYIP",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/dd4864d7f2fe99017c73885f786eae1ecaffe4e6e8f3f34d0d49e9cbbb6e11ec"
+        },
         {
           "audit_id": "audit_18c7d599930b4740a478adb4ee1acefe",
           "date": "2026-11-25",
@@ -1509,13 +1516,6 @@
           "location": "KYIP",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/0888fbfe80f5a8b73db36fb2b236951bc7b393429a91fe5ad4c746ccae969c43"
-        },
-        {
-          "audit_id": "audit_a853295a82aa4c44b6046279b135cf97",
-          "date": "2026-11-12",
-          "location": "KYIP",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/1d64661e135880c0f96400986bf3b3641f73aff278cd630e7aa778cc0080766a"
         }
       ]
     },
@@ -1613,13 +1613,20 @@
     },
     {
       "tail": "N568DC",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 6,
-      "lastClean": "2026-11-25",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-01",
       "lastLocation": "KYIP",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_01873149f6ed42d3aaebcbbfd41a3cee",
+          "date": "2026-12-01",
+          "location": "KYIP",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/8aeb9bf894384778a843f7a46ff61b735848db8e1b6e06158a36130c2c67d7a6"
+        },
         {
           "audit_id": "audit_9f6e1d0afa6f4598b5fcc6de0be52234",
           "date": "2026-11-25",
@@ -1647,13 +1654,6 @@
           "location": "KYIP",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/671b420e8f8d86e95eec597c894946d4ad58c92447728808d881d3c1163c33be"
-        },
-        {
-          "audit_id": "audit_8206f0d6a4ed47f496e83a6cada5eff6",
-          "date": "2026-11-10",
-          "location": "KYIP",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/6e29785f795945be232768f76c1c11df4f8a31787ee4f7161bb941c29978b1d1"
         }
       ]
     },

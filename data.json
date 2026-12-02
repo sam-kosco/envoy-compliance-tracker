@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T16:07:57.082107+00:00",
+  "generated": "2026-12-02T17:07:39.292151+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -971,12 +971,12 @@
     },
     {
       "tail": "N288NN",
-      "lastService": "2026-11-27",
+      "lastService": "2026-12-01",
       "lastED1": "2026-11-18",
       "lastED2": "2026-10-15",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "CVG",
-      "lastTech": "Sellers Davis",
+      "lastIHC": "2026-12-01",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 16,
       "ED2": 12
     },
@@ -2407,6 +2407,15 @@
       "date": "2026-12-01",
       "name": "Darian Eiland",
       "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N288NN",
+      "date": "2026-12-01",
+      "name": "Erica Griffin",
+      "location": "LIT",
       "IHC": 1,
       "ED1": 0,
       "ED2": 0

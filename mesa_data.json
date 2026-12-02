@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T06:28:04.834278+00:00",
+  "generated": "2026-12-02T07:27:33.048987+00:00",
   "cycles": {
     "IHC": 45,
     "ED": 30,
@@ -561,22 +561,22 @@
     },
     {
       "tail": "N87306",
-      "lastService": "2026-11-23",
+      "lastService": "2026-12-01",
       "lastIHC": "2026-10-19",
-      "lastED": "2026-11-04",
+      "lastED": "2026-12-01",
       "lastDSC": "2026-11-14",
-      "lastFD": "2026-11-23",
-      "lastCE": "2026-11-01",
-      "lastRON": "2026-11-23",
-      "lastEC": "2026-11-23",
-      "lastESS": "2026-11-23",
-      "lastTech": "RENEL ANTHONY",
+      "lastFD": "2026-12-01",
+      "lastCE": "2026-12-01",
+      "lastRON": "2026-12-01",
+      "lastEC": "2026-12-01",
+      "lastESS": "2026-12-01",
+      "lastTech": "Raenita Jasper",
       "lastLocation": "IAH",
       "IHC": 1,
-      "ED": 2,
+      "ED": 29,
       "DSC": 12,
-      "FD": 21,
-      "CE": -1
+      "FD": 29,
+      "CE": 29
     },
     {
       "tail": "N87318",
@@ -1216,6 +1216,20 @@
       "DSC": 0,
       "FD": 1,
       "CE": 0,
+      "RON": 1,
+      "EC": 1,
+      "ESS": 1
+    },
+    {
+      "tail": "N87306",
+      "date": "2026-12-01",
+      "name": "Raenita Jasper",
+      "location": "IAH",
+      "IHC": 0,
+      "ED": 1,
+      "DSC": 0,
+      "FD": 1,
+      "CE": 1,
       "RON": 1,
       "EC": 1,
       "ESS": 1

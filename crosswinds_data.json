@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T01:01:32.830552+00:00",
+  "generated": "2026-12-03T02:01:34.406725+00:00",
   "planes": [
     {
       "tail": "N351DC",
@@ -1245,13 +1245,20 @@
     },
     {
       "tail": "N419JS",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 3,
-      "lastClean": "2026-11-30",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-03",
       "lastLocation": "KFNT",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_7062d24f651348f9b68cd8ba562ae3ca",
+          "date": "2026-12-03",
+          "location": "KFNT",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/bb959ce03781420fff42a9be0b6baf7e27d87bcc31e6224ae40766dc57678473"
+        },
         {
           "audit_id": "audit_5e94a3a00f72489198e6a8598efb1b3c",
           "date": "2026-11-30",
@@ -1279,13 +1286,6 @@
           "location": "KFNT",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/7c5ba2ec4d166709d1b51f2dff08a87293717938e8a7e290bd389561ca3597f6"
-        },
-        {
-          "audit_id": "audit_3d2af0e466454e2c89b1e5162a3f4eea",
-          "date": "2026-11-17",
-          "location": "KFNT",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/19700f9348f26755ae536f08a1ee7cb3fd05076c4893f077b6f90a5bde07d312"
         }
       ]
     },

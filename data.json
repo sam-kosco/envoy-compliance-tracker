@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T12:07:32.435486+00:00",
+  "generated": "2026-12-03T13:08:03.990317+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -124,13 +124,13 @@
     },
     {
       "tail": "N211NN",
-      "lastService": "2026-11-28",
-      "lastED1": "2026-10-29",
+      "lastService": "2026-12-02",
+      "lastED1": "2026-12-02",
       "lastED2": "2026-09-04",
-      "lastIHC": "2026-11-28",
+      "lastIHC": "2026-12-02",
       "lastLocation": "DFW",
       "lastTech": "Aunyae Morrison",
-      "ED1": -5,
+      "ED1": 29,
       "ED2": -30
     },
     {
@@ -2499,6 +2499,15 @@
       "location": "DFW",
       "IHC": 1,
       "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N211NN",
+      "date": "2026-12-02",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 1,
       "ED2": 0
     },
     {

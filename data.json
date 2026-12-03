@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T08:08:01.253454+00:00",
+  "generated": "2026-12-03T09:07:32.777480+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -25,12 +25,12 @@
     },
     {
       "tail": "N202NN",
-      "lastService": "2026-11-29",
+      "lastService": "2026-12-20",
       "lastED1": "2026-11-27",
       "lastED2": "2026-10-29",
-      "lastIHC": "2026-11-29",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-20",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 24,
       "ED2": 25
     },
@@ -971,10 +971,10 @@
     },
     {
       "tail": "N288NN",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-02",
       "lastED1": "2026-11-18",
       "lastED2": "2026-10-15",
-      "lastIHC": "2026-12-01",
+      "lastIHC": "2026-12-02",
       "lastLocation": "LIT",
       "lastTech": "Erica Griffin",
       "ED1": 15,
@@ -1180,12 +1180,12 @@
     },
     {
       "tail": "N312BT",
-      "lastService": "2026-11-27",
+      "lastService": "2026-12-02",
       "lastED1": "2026-11-09",
       "lastED2": "2026-11-26",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-02",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 6,
       "ED2": 53
     },
@@ -1202,12 +1202,12 @@
     },
     {
       "tail": "N314AD",
-      "lastService": "2026-11-30",
+      "lastService": "2026-12-02",
       "lastED1": "2026-11-06",
       "lastED2": "2026-10-16",
-      "lastIHC": "2026-11-30",
-      "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
+      "lastIHC": "2026-12-02",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 3,
       "ED2": 12
     },
@@ -1246,12 +1246,12 @@
     },
     {
       "tail": "N318JE",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-02",
       "lastED1": "2026-11-15",
       "lastED2": "2026-10-23",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
+      "lastIHC": "2026-12-02",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 12,
       "ED2": 19
     },
@@ -1477,13 +1477,13 @@
     },
     {
       "tail": "N338AS",
-      "lastService": "2026-11-23",
-      "lastED1": "2026-10-29",
+      "lastService": "2026-12-02",
+      "lastED1": "2026-12-02",
       "lastED2": "2026-10-29",
-      "lastIHC": "2026-11-23",
-      "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
-      "ED1": -5,
+      "lastIHC": "2026-12-02",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
+      "ED1": 29,
       "ED2": 25
     },
     {
@@ -1642,14 +1642,14 @@
     },
     {
       "tail": "N354CG",
-      "lastService": "2026-11-28",
-      "lastED1": "2026-10-25",
-      "lastED2": "2026-09-28",
-      "lastIHC": "2026-11-28",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": -9,
-      "ED2": -6
+      "lastService": "2026-12-02",
+      "lastED1": "2026-12-02",
+      "lastED2": "2026-12-02",
+      "lastIHC": "2026-12-02",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N739AE",
@@ -2169,6 +2169,15 @@
       "ED2": 0
     },
     {
+      "tail": "N202NN",
+      "date": "2026-12-20",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N350CD",
       "date": "2026-12-02",
       "name": "Tanaija Price",
@@ -2245,6 +2254,60 @@
       "date": "2026-12-02",
       "name": "Steven Wilson",
       "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N354CG",
+      "date": "2026-12-02",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N338AS",
+      "date": "2026-12-02",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N312BT",
+      "date": "2026-12-02",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N314AD",
+      "date": "2026-12-02",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N318JE",
+      "date": "2026-12-02",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N288NN",
+      "date": "2026-12-02",
+      "name": "Erica Griffin",
+      "location": "LIT",
       "IHC": 1,
       "ED1": 0,
       "ED2": 0

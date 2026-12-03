@@ -1,28 +1,28 @@
 {
-  "generated": "2026-12-02T21:08:01Z",
+  "generated": "2026-12-03T21:08:01Z",
   "program": "PSA",
-  "night_of": "2026-12-02",
+  "night_of": "2026-12-03",
   "tails": [
     {
       "tail": "N500AE",
-      "overnight": "CAK",
+      "overnight": "IAH",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:26:00Z",
-      "flights_seen": 6
-    },
-    {
-      "tail": "N501BG",
-      "overnight": "SAV",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:43:00Z",
+      "last_arrival": "2026-12-04T05:57:00Z",
       "flights_seen": 7
     },
     {
-      "tail": "N502AE",
-      "overnight": "GSP",
+      "tail": "N501BG",
+      "overnight": "HPN",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:41:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T01:29:00Z",
+      "flights_seen": 6
+    },
+    {
+      "tail": "N502AE",
+      "overnight": "PNS",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T03:20:00Z",
+      "flights_seen": 3
     },
     {
       "tail": "N503AE",
@@ -33,51 +33,51 @@
     },
     {
       "tail": "N506AE",
-      "overnight": "TYS",
+      "overnight": "CHA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:46:00Z",
+      "last_arrival": "2026-12-04T04:06:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N508AE",
-      "overnight": "CLT",
+      "overnight": "JAN",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:13:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T04:57:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N509AE",
-      "overnight": "IAH",
+      "overnight": "TLH",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:37:00Z",
-      "flights_seen": 5
-    },
-    {
-      "tail": "N510AE",
-      "overnight": "JAN",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:51:00Z",
-      "flights_seen": 5
-    },
-    {
-      "tail": "N511AE",
-      "overnight": "DTW",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:25:00Z",
+      "last_arrival": "2026-12-04T04:25:00Z",
       "flights_seen": 6
     },
     {
-      "tail": "N512AE",
-      "overnight": "XNA",
+      "tail": "N510AE",
+      "overnight": "CLT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:28:00Z",
-      "flights_seen": 1
+      "last_arrival": "2026-12-04T01:35:00Z",
+      "flights_seen": 7
+    },
+    {
+      "tail": "N511AE",
+      "overnight": "TYS",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T04:46:00Z",
+      "flights_seen": 5
+    },
+    {
+      "tail": "N512AE",
+      "overnight": "ORF",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T02:15:00Z",
+      "flights_seen": 2
     },
     {
       "tail": "N513AE",
-      "overnight": "DCA",
+      "overnight": "IAH",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:59:00Z",
+      "last_arrival": "2026-12-04T04:37:00Z",
       "flights_seen": 5
     },
     {
@@ -89,30 +89,30 @@
     },
     {
       "tail": "N515AE",
-      "overnight": "TYS",
+      "overnight": "DAY",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:45:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T02:55:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N516AE",
       "overnight": "GYR",
-      "confidence": "in_air",
+      "confidence": "last_known",
       "last_arrival": "2026-12-02T21:19:50Z",
-      "flights_seen": 2
+      "flights_seen": 0
     },
     {
       "tail": "N517AE",
       "overnight": "CAK",
-      "confidence": "scheduled",
+      "confidence": "last_known",
       "last_arrival": "2026-12-03T03:30:00Z",
-      "flights_seen": 1
+      "flights_seen": 0
     },
     {
       "tail": "N518AE",
-      "overnight": "MEM",
+      "overnight": "CAK",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:12:00Z",
+      "last_arrival": "2026-12-04T02:10:00Z",
       "flights_seen": 6
     },
     {
@@ -138,38 +138,38 @@
     },
     {
       "tail": "N522AE",
-      "overnight": "DFW",
+      "overnight": "GYR",
       "confidence": "in_air",
-      "last_arrival": "2026-12-02T21:58:41Z",
+      "last_arrival": "2026-12-03T21:20:30Z",
       "flights_seen": 1
     },
     {
       "tail": "N524AE",
-      "overnight": "ORF",
+      "overnight": "XNA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:15:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T03:28:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N525AE",
-      "overnight": "AVL",
+      "overnight": "CAK",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:08:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T03:47:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N526EA",
-      "overnight": "DCA",
+      "overnight": "TYS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:59:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T02:45:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N527EA",
-      "overnight": "ECP",
+      "overnight": "DAY",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:55:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T02:44:00Z",
+      "flights_seen": 4
     },
     {
       "tail": "N528EG",
@@ -180,220 +180,220 @@
     },
     {
       "tail": "N530EA",
-      "overnight": "ORD",
-      "confidence": "completed",
-      "last_arrival": "2026-12-02T14:41:00Z",
+      "overnight": "PHL",
+      "confidence": "last_known",
+      "last_arrival": "2026-12-03T18:24:00Z",
       "flights_seen": 1
     },
     {
       "tail": "N531EG",
       "overnight": "DCA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:59:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T01:19:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N532EA",
-      "overnight": "SAV",
+      "overnight": "AGS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:37:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T04:55:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N533AE",
-      "overnight": "IAH",
+      "overnight": "GRK",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:57:00Z",
-      "flights_seen": 7
-    },
-    {
-      "tail": "N534AE",
-      "overnight": "AGS",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:55:00Z",
+      "last_arrival": "2026-12-04T03:17:00Z",
       "flights_seen": 6
     },
     {
-      "tail": "N535EA",
-      "overnight": "DTW",
+      "tail": "N534AE",
+      "overnight": "GSP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:55:00Z",
+      "last_arrival": "2026-12-04T01:48:00Z",
+      "flights_seen": 5
+    },
+    {
+      "tail": "N535EA",
+      "overnight": "MKE",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T05:59:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N536EA",
-      "overnight": "CAK",
+      "overnight": "HPN",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:10:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T04:29:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N537EA",
-      "overnight": "HPN",
+      "overnight": "CLT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:27:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T02:13:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N538EG",
-      "overnight": "JAN",
+      "overnight": "DAY",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:57:00Z",
+      "last_arrival": "2026-12-04T02:08:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N539EA",
-      "overnight": "GRK",
+      "overnight": "ECP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:28:00Z",
+      "last_arrival": "2026-12-04T04:11:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N540EG",
-      "overnight": "CHA",
+      "overnight": "CAK",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:06:00Z",
-      "flights_seen": 6
-    },
-    {
-      "tail": "N541EA",
-      "overnight": "MKE",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:59:00Z",
-      "flights_seen": 8
-    },
-    {
-      "tail": "N542EA",
-      "overnight": "PHL",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-02T23:33:00Z",
+      "last_arrival": "2026-12-04T02:26:00Z",
       "flights_seen": 4
     },
     {
-      "tail": "N543EA",
-      "overnight": "PHL",
+      "tail": "N541EA",
+      "overnight": "DTW",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:01:00Z",
+      "last_arrival": "2026-12-04T04:25:00Z",
+      "flights_seen": 6
+    },
+    {
+      "tail": "N542EA",
+      "overnight": "GRR",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T04:47:00Z",
+      "flights_seen": 6
+    },
+    {
+      "tail": "N543EA",
+      "overnight": "MKE",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T03:13:00Z",
       "flights_seen": 5
     },
     {
       "tail": "N544EA",
-      "overnight": "DAY",
+      "overnight": "GSP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:08:00Z",
-      "flights_seen": 3
+      "last_arrival": "2026-12-04T02:56:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N545PB",
-      "overnight": "TLH",
+      "overnight": "ROC",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:25:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T04:49:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N546FF",
-      "overnight": "DAY",
+      "overnight": "DCA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:55:00Z",
+      "last_arrival": "2026-12-04T01:59:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N547NN",
       "overnight": "DCA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:59:00Z",
+      "last_arrival": "2026-12-04T03:30:00Z",
       "flights_seen": 4
     },
     {
       "tail": "N548NN",
-      "overnight": "MSY",
+      "overnight": "LEX",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:55:00Z",
+      "last_arrival": "2026-12-04T05:05:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N549NN",
-      "overnight": "PVD",
+      "overnight": "JAX",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:36:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T04:59:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N550NN",
-      "overnight": "ATL",
+      "overnight": "MDT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:14:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T05:17:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N551NN",
-      "overnight": "CRW",
+      "overnight": "ORF",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:05:00Z",
+      "last_arrival": "2026-12-04T02:43:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N552NN",
-      "overnight": "CLE",
+      "overnight": "AVP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:51:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T05:28:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N553NN",
-      "overnight": "DSM",
+      "overnight": "HSV",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:00:00Z",
+      "last_arrival": "2026-12-04T04:05:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N554NN",
-      "overnight": "DAB",
+      "overnight": "CLE",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:52:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T05:45:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N555NN",
-      "overnight": "CVG",
+      "overnight": "HSV",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T00:21:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T02:56:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N556NN",
-      "overnight": "ATW",
+      "overnight": "ECP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:59:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T06:21:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N557NN",
-      "overnight": "AVP",
+      "overnight": "BHM",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:33:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T05:46:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N558NN",
-      "overnight": "HSV",
+      "overnight": "TYS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:05:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T04:59:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N559NN",
-      "overnight": "ILM",
+      "overnight": "CLT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:09:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T02:08:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N560NN",
-      "overnight": "TYS",
+      "overnight": "CVG",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:53:00Z",
-      "flights_seen": 7
+      "last_arrival": "2026-12-04T00:29:00Z",
+      "flights_seen": 4
     },
     {
       "tail": "N561NN",
@@ -404,65 +404,65 @@
     },
     {
       "tail": "N562NN",
-      "overnight": "TYS",
+      "overnight": "DAY",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:43:00Z",
+      "last_arrival": "2026-12-04T01:59:00Z",
       "flights_seen": 4
     },
     {
       "tail": "N563NN",
-      "overnight": "MDT",
+      "overnight": "DCA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:22:00Z",
-      "flights_seen": 7
+      "last_arrival": "2026-12-04T01:59:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N564NN",
-      "overnight": "LEX",
+      "overnight": "ATW",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:59:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T05:20:00Z",
+      "flights_seen": 3
     },
     {
       "tail": "N565NN",
-      "overnight": "GPT",
+      "overnight": "HRL",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:30:00Z",
+      "last_arrival": "2026-12-04T04:54:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N566NN",
-      "overnight": "JAX",
+      "overnight": "GNV",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:59:00Z",
+      "last_arrival": "2026-12-04T03:53:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N567NN",
-      "overnight": "SBN",
+      "overnight": "BTR",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:45:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T05:59:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N568NN",
-      "overnight": "CLE",
+      "overnight": "MLB",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:01:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T04:58:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N569NN",
-      "overnight": "GPT",
+      "overnight": "GSP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:43:00Z",
+      "last_arrival": "2026-12-04T02:27:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N570NN",
-      "overnight": "PIA",
+      "overnight": "CVG",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:55:00Z",
+      "last_arrival": "2026-12-04T01:02:00Z",
       "flights_seen": 6
     },
     {
@@ -474,73 +474,73 @@
     },
     {
       "tail": "N572NN",
-      "overnight": "MAF",
+      "overnight": "GRK",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:44:00Z",
+      "last_arrival": "2026-12-04T05:59:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N573NN",
-      "overnight": "PHL",
-      "confidence": "completed",
-      "last_arrival": "2026-12-02T12:57:00Z",
-      "flights_seen": 1
+      "overnight": "SAV",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T02:03:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N574NN",
-      "overnight": "CVG",
+      "overnight": "BTV",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:02:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T03:57:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N575NN",
-      "overnight": "MLB",
+      "overnight": "CVG",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:28:00Z",
+      "last_arrival": "2026-12-04T02:46:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N576NN",
-      "overnight": "BHM",
+      "overnight": "PNS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:47:00Z",
+      "last_arrival": "2026-12-04T01:46:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N577NN",
-      "overnight": "YUL",
+      "overnight": "CLT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:57:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T02:54:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N578NN",
       "overnight": "GSP",
-      "confidence": "scheduled",
+      "confidence": "last_known",
       "last_arrival": "2026-12-03T00:43:00Z",
-      "flights_seen": 5
+      "flights_seen": 0
     },
     {
       "tail": "N579NN",
-      "overnight": "BTR",
+      "overnight": "AVL",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:01:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T04:59:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N580NN",
-      "overnight": "BTV",
+      "overnight": "GPT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:48:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T05:55:00Z",
+      "flights_seen": 10
     },
     {
       "tail": "N581NN",
-      "overnight": "CRP",
+      "overnight": "ROA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:55:00Z",
-      "flights_seen": 8
+      "last_arrival": "2026-12-04T04:31:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N582NN",
@@ -560,329 +560,329 @@
       "tail": "N584NN",
       "overnight": "DFW",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:24:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T04:13:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N585NN",
       "overnight": "DAY",
-      "confidence": "completed",
+      "confidence": "last_known",
       "last_arrival": "2026-12-02T15:33:07Z",
-      "flights_seen": 1
+      "flights_seen": 0
     },
     {
       "tail": "N586NN",
-      "overnight": "ROA",
+      "overnight": "TLH",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:35:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T04:30:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N587NN",
-      "overnight": "CLT",
+      "overnight": "ABE",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T00:21:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T05:21:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N588NN",
-      "overnight": "MHT",
+      "overnight": "JAN",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:49:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T01:40:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N589NN",
-      "overnight": "SAV",
+      "overnight": "SYR",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:14:00Z",
+      "last_arrival": "2026-12-04T03:53:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N590NN",
       "overnight": "DFW",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:51:00Z",
-      "flights_seen": 5
+      "confidence": "completed",
+      "last_arrival": "2026-12-03T14:40:00Z",
+      "flights_seen": 1
     },
     {
       "tail": "N591NN",
-      "overnight": "PHL",
+      "overnight": "MAF",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-02T23:25:00Z",
-      "flights_seen": 3
+      "last_arrival": "2026-12-04T04:44:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N592NN",
-      "overnight": "VPS",
+      "overnight": "CAE",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:37:00Z",
+      "last_arrival": "2026-12-04T03:16:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N593NN",
-      "overnight": "BTV",
+      "overnight": "GSP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:03:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T04:37:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N594NN",
-      "overnight": "DFW",
+      "overnight": "AGS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:50:00Z",
+      "last_arrival": "2026-12-04T03:11:00Z",
       "flights_seen": 5
     },
     {
       "tail": "N595NN",
-      "overnight": "AVP",
-      "confidence": "last_known",
-      "last_arrival": "2026-11-28T05:22:00Z",
-      "flights_seen": 0
+      "overnight": "TYS",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T02:48:00Z",
+      "flights_seen": 2
     },
     {
       "tail": "N596NN",
-      "overnight": "DAY",
+      "overnight": "AVL",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:04:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T02:59:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N597NN",
-      "overnight": "GNV",
+      "overnight": "TYS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:53:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T03:43:00Z",
+      "flights_seen": 4
     },
     {
       "tail": "N598NN",
       "overnight": "DAY",
-      "confidence": "scheduled",
+      "confidence": "last_known",
       "last_arrival": "2026-12-03T02:12:00Z",
-      "flights_seen": 5
+      "flights_seen": 0
     },
     {
       "tail": "N599NN",
-      "overnight": "ORF",
+      "overnight": "BGR",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:08:00Z",
+      "last_arrival": "2026-12-04T04:56:00Z",
       "flights_seen": 5
     },
     {
       "tail": "N600NN",
-      "overnight": "GSP",
+      "overnight": "DAB",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:34:00Z",
+      "last_arrival": "2026-12-04T04:04:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N601EN",
-      "overnight": "BTR",
+      "overnight": "MGM",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:53:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T06:00:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N602NN",
       "overnight": "TYS",
-      "confidence": "scheduled",
+      "confidence": "last_known",
       "last_arrival": "2026-12-03T02:39:00Z",
-      "flights_seen": 6
+      "flights_seen": 0
     },
     {
       "tail": "N603NN",
-      "overnight": "MSP",
+      "overnight": "CLE",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:45:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T04:01:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N604NN",
-      "overnight": "PNS",
+      "overnight": "BTR",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:54:00Z",
+      "last_arrival": "2026-12-04T03:02:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N605NN",
-      "overnight": "HRL",
+      "overnight": "PNS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:54:00Z",
+      "last_arrival": "2026-12-04T03:58:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N606NN",
-      "overnight": "BHM",
+      "overnight": "GSP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:47:00Z",
+      "last_arrival": "2026-12-04T00:42:00Z",
       "flights_seen": 5
     },
     {
       "tail": "N607NN",
-      "overnight": "PNS",
+      "overnight": "MHT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:58:00Z",
+      "last_arrival": "2026-12-04T03:57:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N608NN",
-      "overnight": "GRK",
+      "overnight": "BTR",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:59:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T04:53:00Z",
+      "flights_seen": 8
     },
     {
       "tail": "N609NN",
-      "overnight": "GSP",
+      "overnight": "MSY",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:01:00Z",
+      "last_arrival": "2026-12-04T04:00:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N610NN",
-      "overnight": "CLT",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-02T23:53:00Z",
-      "flights_seen": 5
+      "overnight": "QRO",
+      "confidence": "completed",
+      "last_arrival": "2026-12-03T19:13:08Z",
+      "flights_seen": 1
     },
     {
       "tail": "N611NN",
-      "overnight": "ORF",
+      "overnight": "MSP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:50:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T03:27:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N612NN",
-      "overnight": "TYS",
+      "overnight": "BTV",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:58:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T03:59:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N613NN",
-      "overnight": "TLH",
+      "overnight": "DAY",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:30:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T02:12:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N614NN",
-      "overnight": "JAN",
+      "overnight": "CAK",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:48:00Z",
-      "flights_seen": 8
+      "last_arrival": "2026-12-04T01:29:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N615NN",
       "overnight": "DFW",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:35:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T03:40:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N616NN",
-      "overnight": "BGR",
+      "overnight": "BTR",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:56:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T03:53:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N617NN",
-      "overnight": "BTR",
+      "overnight": "DAY",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:53:00Z",
-      "flights_seen": 2
+      "last_arrival": "2026-12-04T03:00:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N618NN",
-      "overnight": "CLT",
-      "confidence": "completed",
-      "last_arrival": "2026-12-02T20:48:00Z",
-      "flights_seen": 3
+      "overnight": "SBN",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T04:54:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N619NN",
-      "overnight": "BTR",
+      "overnight": "MOB",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:02:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T04:54:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N629NN",
       "overnight": "YUL",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:48:00Z",
+      "last_arrival": "2026-12-04T03:48:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N630NN",
       "overnight": "ORF",
-      "confidence": "last_known",
-      "last_arrival": "2026-12-01T22:15:45Z",
-      "flights_seen": 0
-    },
-    {
-      "tail": "N631NN",
-      "overnight": "CAK",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T00:37:00Z",
+      "last_arrival": "2026-12-04T00:48:00Z",
       "flights_seen": 4
     },
     {
-      "tail": "N632NN",
-      "overnight": "AGS",
+      "tail": "N631NN",
+      "overnight": "SAV",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:11:00Z",
+      "last_arrival": "2026-12-04T02:03:00Z",
       "flights_seen": 6
     },
     {
-      "tail": "N633NN",
-      "overnight": "CAE",
+      "tail": "N632NN",
+      "overnight": "GPT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:30:00Z",
+      "last_arrival": "2026-12-04T05:58:00Z",
+      "flights_seen": 8
+    },
+    {
+      "tail": "N633NN",
+      "overnight": "VPS",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T04:23:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N634NN",
-      "overnight": "SDF",
+      "overnight": "ORF",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:43:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-04T03:08:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N635NN",
-      "overnight": "DAY",
+      "overnight": "YUL",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:12:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T03:58:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N636NN",
       "overnight": "DAY",
-      "confidence": "scheduled",
+      "confidence": "last_known",
       "last_arrival": "2026-12-03T01:16:00Z",
-      "flights_seen": 4
+      "flights_seen": 0
     },
     {
       "tail": "N637NN",
       "overnight": "DCA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:30:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T02:30:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N638NN",
-      "overnight": "MOB",
+      "overnight": "ATL",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:54:00Z",
+      "last_arrival": "2026-12-04T03:02:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N639NN",
-      "overnight": "ECP",
+      "overnight": "CID",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:53:00Z",
+      "last_arrival": "2026-12-04T06:07:00Z",
       "flights_seen": 6
     },
     {
@@ -894,73 +894,73 @@
     },
     {
       "tail": "N641NN",
-      "overnight": "SYR",
+      "overnight": "PIA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:53:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T05:59:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N643NN",
-      "overnight": "SAV",
+      "overnight": "LFT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:23:00Z",
+      "last_arrival": "2026-12-04T04:05:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N644NN",
-      "overnight": "LFT",
+      "overnight": "PVD",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:16:00Z",
+      "last_arrival": "2026-12-04T03:36:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N645NN",
-      "overnight": "CVG",
+      "overnight": "TYS",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:46:00Z",
-      "flights_seen": 2
-    },
-    {
-      "tail": "N646NN",
-      "overnight": "LEX",
-      "confidence": "last_known",
-      "last_arrival": "2026-12-02T04:58:00Z",
-      "flights_seen": 0
-    },
-    {
-      "tail": "N647NN",
-      "overnight": "AVL",
-      "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:23:00Z",
+      "last_arrival": "2026-12-04T01:58:00Z",
       "flights_seen": 6
     },
     {
-      "tail": "N649NN",
-      "overnight": "ORF",
+      "tail": "N646NN",
+      "overnight": "CRP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T00:48:00Z",
-      "flights_seen": 5
+      "last_arrival": "2026-12-04T05:55:00Z",
+      "flights_seen": 7
     },
     {
-      "tail": "N702PS",
-      "overnight": "LAW",
+      "tail": "N647NN",
+      "overnight": "CRW",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:14:00Z",
+      "last_arrival": "2026-12-04T04:57:00Z",
+      "flights_seen": 7
+    },
+    {
+      "tail": "N649NN",
+      "overnight": "MEM",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T05:57:00Z",
       "flights_seen": 8
     },
     {
-      "tail": "N703PS",
-      "overnight": "GSP",
+      "tail": "N702PS",
+      "overnight": "DCA",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T01:48:00Z",
+      "last_arrival": "2026-12-04T03:44:00Z",
       "flights_seen": 5
     },
     {
-      "tail": "N705PS",
-      "overnight": "ROC",
+      "tail": "N703PS",
+      "overnight": "CLT",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:59:00Z",
-      "flights_seen": 7
+      "last_arrival": "2026-12-04T00:45:00Z",
+      "flights_seen": 3
+    },
+    {
+      "tail": "N705PS",
+      "overnight": "SAV",
+      "confidence": "scheduled",
+      "last_arrival": "2026-12-04T03:43:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N706PS",
@@ -978,17 +978,17 @@
     },
     {
       "tail": "N710PS",
-      "overnight": "HPN",
+      "overnight": "DSM",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:29:00Z",
+      "last_arrival": "2026-12-04T05:00:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N712PS",
-      "overnight": "MGM",
+      "overnight": "LAW",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:26:00Z",
-      "flights_seen": 2
+      "last_arrival": "2026-12-04T05:14:00Z",
+      "flights_seen": 6
     },
     {
       "tail": "N716PS",
@@ -999,17 +999,17 @@
     },
     {
       "tail": "N718PS",
-      "overnight": "GRR",
+      "overnight": "DTW",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:13:00Z",
-      "flights_seen": 7
+      "last_arrival": "2026-12-04T02:55:00Z",
+      "flights_seen": 5
     },
     {
       "tail": "N719PS",
-      "overnight": "PNS",
+      "overnight": "GSP",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:20:00Z",
-      "flights_seen": 6
+      "last_arrival": "2026-12-03T21:23:07Z",
+      "flights_seen": 1
     },
     {
       "tail": "N720PS",
@@ -1029,7 +1029,7 @@
       "tail": "N725PS",
       "overnight": "BHM",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T05:42:00Z",
+      "last_arrival": "2026-12-04T05:25:00Z",
       "flights_seen": 6
     },
     {
@@ -1048,78 +1048,80 @@
     },
     {
       "tail": "N507AE",
-      "overnight": "MKE",
+      "overnight": "SAV",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T02:57:00Z",
+      "last_arrival": "2026-12-04T01:37:00Z",
       "flights_seen": 6
     },
     {
       "tail": "N523AE",
-      "overnight": "DCA",
+      "overnight": "JAN",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T03:25:00Z",
-      "flights_seen": 4
+      "last_arrival": "2026-12-04T04:26:00Z",
+      "flights_seen": 7
     },
     {
       "tail": "N648NN",
-      "overnight": "ABE",
+      "overnight": "LEX",
       "confidence": "scheduled",
-      "last_arrival": "2026-12-03T04:25:00Z",
+      "last_arrival": "2026-12-04T03:00:00Z",
       "flights_seen": 6
     }
   ],
   "by_airport": {
     "ABE": [
-      "N648NN"
+      "N587NN"
     ],
     "AGS": [
-      "N534AE",
-      "N632NN"
+      "N532EA",
+      "N594NN"
     ],
     "ATL": [
       "N528EG",
-      "N550NN"
+      "N638NN"
     ],
     "ATW": [
-      "N556NN"
+      "N564NN"
     ],
     "AVL": [
-      "N525AE",
-      "N647NN"
+      "N579NN",
+      "N596NN"
     ],
     "AVP": [
-      "N557NN",
-      "N595NN"
+      "N552NN"
     ],
     "BGR": [
-      "N616NN"
+      "N599NN"
     ],
     "BHM": [
-      "N576NN",
-      "N606NN",
+      "N557NN",
       "N725PS"
     ],
     "BTR": [
-      "N579NN",
-      "N601EN",
-      "N617NN",
-      "N619NN"
+      "N567NN",
+      "N604NN",
+      "N608NN",
+      "N616NN"
     ],
     "BTV": [
-      "N580NN",
-      "N593NN"
+      "N574NN",
+      "N612NN"
     ],
     "CAE": [
-      "N633NN"
+      "N592NN"
     ],
     "CAK": [
-      "N500AE",
       "N517AE",
-      "N536EA",
-      "N631NN"
+      "N518AE",
+      "N525AE",
+      "N540EG",
+      "N614NN"
     ],
     "CHA": [
-      "N540EG"
+      "N506AE"
+    ],
+    "CID": [
+      "N639NN"
     ],
     "CKB": [
       "N504AE",
@@ -1127,187 +1129,182 @@
       "N720PS"
     ],
     "CLE": [
-      "N552NN",
-      "N568NN"
+      "N554NN",
+      "N603NN"
     ],
     "CLT": [
-      "N508AE",
-      "N587NN",
-      "N610NN",
-      "N618NN"
+      "N510AE",
+      "N537EA",
+      "N559NN",
+      "N577NN",
+      "N703PS"
     ],
     "CRP": [
-      "N581NN"
+      "N646NN"
     ],
     "CRW": [
-      "N551NN"
+      "N647NN"
     ],
     "CVG": [
-      "N555NN",
-      "N574NN",
-      "N645NN"
+      "N560NN",
+      "N570NN",
+      "N575NN"
     ],
     "DAB": [
-      "N554NN"
+      "N600NN"
     ],
     "DAY": [
-      "N544EA",
-      "N546FF",
+      "N515AE",
+      "N527EA",
+      "N538EG",
+      "N562NN",
       "N585NN",
-      "N596NN",
       "N598NN",
-      "N635NN",
+      "N613NN",
+      "N617NN",
       "N636NN"
     ],
     "DCA": [
-      "N513AE",
-      "N523AE",
-      "N526EA",
       "N531EG",
+      "N546FF",
       "N547NN",
-      "N637NN"
+      "N563NN",
+      "N637NN",
+      "N702PS"
     ],
     "DFW": [
       "N503AE",
-      "N522AE",
       "N584NN",
       "N590NN",
-      "N594NN",
       "N615NN"
     ],
     "DSM": [
-      "N553NN"
-    ],
-    "DTW": [
-      "N511AE",
-      "N535EA"
-    ],
-    "ECP": [
-      "N527EA",
-      "N639NN"
-    ],
-    "GNV": [
-      "N597NN"
-    ],
-    "GPT": [
-      "N565NN",
-      "N569NN"
-    ],
-    "GRK": [
-      "N539EA",
-      "N608NN"
-    ],
-    "GRR": [
-      "N718PS"
-    ],
-    "GSP": [
-      "N502AE",
-      "N521AE",
-      "N578NN",
-      "N582NN",
-      "N600NN",
-      "N609NN",
-      "N703PS"
-    ],
-    "GYR": [
-      "N516AE"
-    ],
-    "HPN": [
-      "N537EA",
       "N710PS"
     ],
-    "HRL": [
-      "N605NN"
+    "DTW": [
+      "N541EA",
+      "N718PS"
     ],
-    "HSV": [
-      "N558NN"
+    "ECP": [
+      "N539EA",
+      "N556NN"
     ],
-    "IAH": [
-      "N509AE",
-      "N533AE"
-    ],
-    "ILM": [
-      "N559NN"
-    ],
-    "JAN": [
-      "N510AE",
-      "N538EG",
-      "N614NN"
-    ],
-    "JAX": [
+    "GNV": [
       "N566NN"
     ],
-    "LAW": [
-      "N702PS"
+    "GPT": [
+      "N580NN",
+      "N632NN"
     ],
-    "LEX": [
-      "N564NN",
-      "N646NN"
-    ],
-    "LFT": [
-      "N644NN"
-    ],
-    "MAF": [
+    "GRK": [
+      "N533AE",
       "N572NN"
     ],
-    "MDT": [
-      "N563NN"
+    "GRR": [
+      "N542EA"
     ],
-    "MEM": [
-      "N518AE"
+    "GSP": [
+      "N521AE",
+      "N534AE",
+      "N544EA",
+      "N569NN",
+      "N578NN",
+      "N582NN",
+      "N593NN",
+      "N606NN",
+      "N719PS"
     ],
-    "MGM": [
-      "N712PS"
+    "GYR": [
+      "N516AE",
+      "N522AE"
     ],
-    "MHT": [
+    "HPN": [
+      "N501BG",
+      "N536EA"
+    ],
+    "HRL": [
+      "N565NN"
+    ],
+    "HSV": [
+      "N553NN",
+      "N555NN"
+    ],
+    "IAH": [
+      "N500AE",
+      "N513AE"
+    ],
+    "JAN": [
+      "N508AE",
+      "N523AE",
       "N588NN"
     ],
+    "JAX": [
+      "N549NN"
+    ],
+    "LAW": [
+      "N712PS"
+    ],
+    "LEX": [
+      "N548NN",
+      "N648NN"
+    ],
+    "LFT": [
+      "N643NN"
+    ],
+    "MAF": [
+      "N591NN"
+    ],
+    "MDT": [
+      "N550NN"
+    ],
+    "MEM": [
+      "N649NN"
+    ],
+    "MGM": [
+      "N601EN"
+    ],
+    "MHT": [
+      "N607NN"
+    ],
     "MKE": [
-      "N507AE",
-      "N541EA"
+      "N535EA",
+      "N543EA"
     ],
     "MLB": [
-      "N575NN"
+      "N568NN"
     ],
     "MOB": [
-      "N638NN"
+      "N619NN"
     ],
     "MSP": [
-      "N603NN"
+      "N611NN"
     ],
     "MSY": [
-      "N548NN"
+      "N609NN"
     ],
     "NQA": [
       "N708PS"
     ],
-    "ORD": [
-      "N530EA"
-    ],
     "ORF": [
-      "N524AE",
-      "N599NN",
-      "N611NN",
+      "N512AE",
+      "N551NN",
       "N630NN",
-      "N649NN"
+      "N634NN"
     ],
     "PHL": [
-      "N542EA",
-      "N543EA",
-      "N573NN",
-      "N591NN"
+      "N530EA"
     ],
     "PIA": [
-      "N570NN"
+      "N641NN"
     ],
     "PNS": [
+      "N502AE",
       "N514AE",
-      "N604NN",
-      "N607NN",
-      "N719PS"
+      "N576NN",
+      "N605NN"
     ],
     "PVD": [
-      "N549NN"
+      "N644NN"
     ],
     "QRO": [
       "N520DC",
@@ -1315,53 +1312,52 @@
       "N561NN",
       "N571NN",
       "N583NN",
+      "N610NN",
       "N723PS"
     ],
     "ROA": [
-      "N586NN"
+      "N581NN"
     ],
     "ROC": [
-      "N705PS"
+      "N545PB"
     ],
     "SAV": [
-      "N501BG",
+      "N507AE",
       "N519AE",
-      "N532EA",
-      "N589NN",
-      "N643NN"
+      "N573NN",
+      "N631NN",
+      "N705PS"
     ],
     "SBN": [
-      "N567NN"
-    ],
-    "SDF": [
-      "N634NN"
+      "N618NN"
     ],
     "SYR": [
-      "N641NN"
+      "N589NN"
     ],
     "TLH": [
-      "N545PB",
-      "N613NN"
+      "N509AE",
+      "N586NN"
     ],
     "TYS": [
-      "N506AE",
-      "N515AE",
-      "N560NN",
-      "N562NN",
+      "N511AE",
+      "N526EA",
+      "N558NN",
+      "N595NN",
+      "N597NN",
       "N602NN",
-      "N612NN",
       "N640NN",
+      "N645NN",
       "N706PS"
     ],
     "VPS": [
-      "N592NN"
+      "N633NN"
     ],
     "XNA": [
-      "N512AE"
+      "N524AE"
     ],
     "YUL": [
-      "N577NN",
-      "N629NN"
+      "N629NN",
+      "N635NN"
     ]
   },
   "covered_airports": [
@@ -1376,63 +1372,69 @@
   ],
   "at_covered": {
     "CAK": [
-      "N500AE",
       "N517AE",
-      "N536EA",
-      "N631NN"
+      "N518AE",
+      "N525AE",
+      "N540EG",
+      "N614NN"
     ],
     "CLT": [
-      "N508AE",
-      "N587NN",
-      "N610NN",
-      "N618NN"
+      "N510AE",
+      "N537EA",
+      "N559NN",
+      "N577NN",
+      "N703PS"
     ],
     "CVG": [
-      "N555NN",
-      "N574NN",
-      "N645NN"
+      "N560NN",
+      "N570NN",
+      "N575NN"
     ],
     "DAY": [
-      "N544EA",
-      "N546FF",
+      "N515AE",
+      "N527EA",
+      "N538EG",
+      "N562NN",
       "N585NN",
-      "N596NN",
       "N598NN",
-      "N635NN",
+      "N613NN",
+      "N617NN",
       "N636NN"
     ],
     "DCA": [
-      "N513AE",
-      "N523AE",
-      "N526EA",
       "N531EG",
+      "N546FF",
       "N547NN",
-      "N637NN"
+      "N563NN",
+      "N637NN",
+      "N702PS"
     ],
     "GSP": [
-      "N502AE",
       "N521AE",
+      "N534AE",
+      "N544EA",
+      "N569NN",
       "N578NN",
       "N582NN",
-      "N600NN",
-      "N609NN",
-      "N703PS"
+      "N593NN",
+      "N606NN",
+      "N719PS"
     ],
     "ORF": [
-      "N524AE",
-      "N599NN",
-      "N611NN",
+      "N512AE",
+      "N551NN",
       "N630NN",
-      "N649NN"
+      "N634NN"
     ],
     "TYS": [
-      "N506AE",
-      "N515AE",
-      "N560NN",
-      "N562NN",
+      "N511AE",
+      "N526EA",
+      "N558NN",
+      "N595NN",
+      "N597NN",
       "N602NN",
-      "N612NN",
       "N640NN",
+      "N645NN",
       "N706PS"
     ]
   },

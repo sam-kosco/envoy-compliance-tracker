@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T07:07:32.884192+00:00",
+  "generated": "2026-12-04T08:08:05.964385+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -421,12 +421,12 @@
     },
     {
       "tail": "N238NN",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-16",
       "lastED2": "2026-10-15",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "XNA",
-      "lastTech": "David Awe",
+      "lastIHC": "2026-12-03",
+      "lastLocation": "SGF",
+      "lastTech": "Steven Wilson",
       "ED1": 12,
       "ED2": 10
     },
@@ -696,10 +696,10 @@
     },
     {
       "tail": "N263NN",
-      "lastService": "2026-11-28",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-22",
       "lastED2": "2026-11-22",
-      "lastIHC": "2026-11-28",
+      "lastIHC": "2026-12-03",
       "lastLocation": "DFW",
       "lastTech": "Aunyae Morrison",
       "ED1": 18,
@@ -762,13 +762,13 @@
     },
     {
       "tail": "N269NN",
-      "lastService": "2026-11-28",
-      "lastED1": "2026-10-31",
+      "lastService": "2026-12-03",
+      "lastED1": "2026-12-03",
       "lastED2": "2026-09-30",
-      "lastIHC": "2026-11-28",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
-      "ED1": -4,
+      "lastIHC": "2026-12-03",
+      "lastLocation": "SGF",
+      "lastTech": "Steven Wilson",
+      "ED1": 29,
       "ED2": -5
     },
     {
@@ -784,12 +784,12 @@
     },
     {
       "tail": "N271NN",
-      "lastService": "2026-11-28",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-09",
       "lastED2": "2026-11-02",
-      "lastIHC": "2026-11-28",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-03",
+      "lastLocation": "SGF",
+      "lastTech": "Steven Wilson",
       "ED1": 5,
       "ED2": 28
     },
@@ -1048,12 +1048,12 @@
     },
     {
       "tail": "N299JJ",
-      "lastService": "2026-11-27",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-15",
       "lastED2": "2026-11-15",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-03",
+      "lastLocation": "SGF",
+      "lastTech": "Steven Wilson",
       "ED1": 11,
       "ED2": 41
     },
@@ -1917,12 +1917,12 @@
     },
     {
       "tail": "N774JG",
-      "lastService": "2026-11-26",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-20",
       "lastED2": "2026-08-24",
-      "lastIHC": "2026-11-26",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-03",
+      "lastLocation": "SGF",
+      "lastTech": "Steven Wilson",
       "ED1": 16,
       "ED2": -42
     },
@@ -2223,6 +2223,51 @@
       "ED2": 0
     },
     {
+      "tail": "N774JG",
+      "date": "2026-12-03",
+      "name": "Steven Wilson",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N269NN",
+      "date": "2026-12-03",
+      "name": "Steven Wilson",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N271NN",
+      "date": "2026-12-03",
+      "name": "Steven Wilson",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N238NN",
+      "date": "2026-12-03",
+      "name": "Steven Wilson",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N299JJ",
+      "date": "2026-12-03",
+      "name": "Steven Wilson",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N242NN",
       "date": "2026-12-03",
       "name": "Aunyae Morrison",
@@ -2251,6 +2296,15 @@
     },
     {
       "tail": "N222NS",
+      "date": "2026-12-03",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N263NN",
       "date": "2026-12-03",
       "name": "Aunyae Morrison",
       "location": "DFW",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T11:07:42.226295+00:00",
+  "generated": "2026-12-04T12:08:17.912621+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -454,12 +454,12 @@
     },
     {
       "tail": "N241NN",
-      "lastService": "2026-11-27",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-06",
       "lastED2": "2026-11-14",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
+      "lastIHC": "2026-12-03",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 2,
       "ED2": 40
     },
@@ -839,12 +839,12 @@
     },
     {
       "tail": "N276NN",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-30",
       "lastED2": "2026-10-22",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-12-03",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 26,
       "ED2": 17
     },
@@ -1521,12 +1521,12 @@
     },
     {
       "tail": "N342KR",
-      "lastService": "2026-11-30",
+      "lastService": "2026-12-03",
       "lastED1": "2026-11-22",
       "lastED2": "2026-11-03",
-      "lastIHC": "2026-11-30",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
+      "lastIHC": "2026-12-03",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 18,
       "ED2": 29
     },
@@ -2530,6 +2530,33 @@
     },
     {
       "tail": "N771JV",
+      "date": "2026-12-03",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N241NN",
+      "date": "2026-12-03",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N276NN",
+      "date": "2026-12-03",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N342KR",
       "date": "2026-12-03",
       "name": "Aunyae Morrison",
       "location": "DFW",

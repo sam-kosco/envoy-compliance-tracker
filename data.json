@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T08:07:31.315996+00:00",
+  "generated": "2026-12-05T09:08:11.953244+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -344,10 +344,10 @@
     },
     {
       "tail": "N231AN",
-      "lastService": "2026-11-28",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-15",
       "lastED2": "2026-10-21",
-      "lastIHC": "2026-11-28",
+      "lastIHC": "2026-12-04",
       "lastLocation": "XNA",
       "lastTech": "Ashley Burke",
       "ED1": 10,
@@ -399,12 +399,12 @@
     },
     {
       "tail": "N236NN",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-16",
       "lastED2": "2026-11-21",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "XNA",
+      "lastTech": "Ashley Burke",
       "ED1": 11,
       "ED2": 46
     },
@@ -619,12 +619,12 @@
     },
     {
       "tail": "N256NN",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-27",
       "lastED2": "2026-11-01",
-      "lastIHC": "2026-12-01",
+      "lastIHC": "2026-12-04",
       "lastLocation": "XNA",
-      "lastTech": "David Awe",
+      "lastTech": "Ashley Burke",
       "ED1": 22,
       "ED2": 26
     },
@@ -872,12 +872,12 @@
     },
     {
       "tail": "N279MQ",
-      "lastService": "2026-12-02",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-24",
       "lastED2": "2026-10-24",
-      "lastIHC": "2026-12-02",
+      "lastIHC": "2026-12-04",
       "lastLocation": "XNA",
-      "lastTech": "David Awe",
+      "lastTech": "Ashley Burke",
       "ED1": 19,
       "ED2": 18
     },
@@ -1004,10 +1004,10 @@
     },
     {
       "tail": "N291NN",
-      "lastService": "2026-11-22",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-14",
       "lastED2": "2026-11-14",
-      "lastIHC": "2026-11-22",
+      "lastIHC": "2026-12-04",
       "lastLocation": "XNA",
       "lastTech": "Ashley Burke",
       "ED1": 9,
@@ -1510,23 +1510,23 @@
     },
     {
       "tail": "N341MB",
-      "lastService": "2026-11-23",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-22",
       "lastED2": "2026-10-26",
-      "lastIHC": "2026-11-23",
-      "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "XNA",
+      "lastTech": "Ashley Burke",
       "ED1": 17,
       "ED2": 20
     },
     {
       "tail": "N342KR",
-      "lastService": "2026-12-03",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-22",
       "lastED2": "2026-11-03",
-      "lastIHC": "2026-12-03",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "XNA",
+      "lastTech": "Ashley Burke",
       "ED1": 17,
       "ED2": 28
     },
@@ -1609,13 +1609,13 @@
     },
     {
       "tail": "N351SC",
-      "lastService": "2026-11-27",
-      "lastED1": "2026-10-29",
+      "lastService": "2026-12-04",
+      "lastED1": "2026-12-04",
       "lastED2": "2026-11-16",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": -7,
+      "lastIHC": "2026-12-04",
+      "lastLocation": "XNA",
+      "lastTech": "Ashley Burke",
+      "ED1": 29,
       "ED2": 41
     },
     {
@@ -2038,12 +2038,12 @@
     },
     {
       "tail": "N787BP",
-      "lastService": "2026-11-23",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-05",
       "lastED2": "2026-10-15",
-      "lastIHC": "2026-11-23",
+      "lastIHC": "2026-12-04",
       "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
+      "lastTech": "Aunyae Morrison",
       "ED1": 0,
       "ED2": 9
     },
@@ -2137,12 +2137,12 @@
     },
     {
       "tail": "N359MH",
-      "lastService": "2026-12-03",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-21",
       "lastED2": "2026-10-14",
-      "lastIHC": "2026-12-03",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "XNA",
+      "lastTech": "Ashley Burke",
       "ED1": 16,
       "ED2": 8
     },
@@ -2259,6 +2259,87 @@
       "ED2": 0
     },
     {
+      "tail": "N279MQ",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N359MH",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N291NN",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N256NN",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N341MB",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N342KR",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N236NN",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N351SC",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N231AN",
+      "date": "2026-12-04",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N319RG",
       "date": "2026-12-04",
       "name": "Aunyae Morrison",
@@ -2287,6 +2368,15 @@
     },
     {
       "tail": "N332JG",
+      "date": "2026-12-04",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N787BP",
       "date": "2026-12-04",
       "name": "Aunyae Morrison",
       "location": "DFW",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T04:07:37.076406+00:00",
+  "generated": "2026-12-05T06:07:34.145430+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -773,12 +773,12 @@
     },
     {
       "tail": "N270NN",
-      "lastService": "2026-11-27",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-18",
       "lastED2": "2026-11-18",
-      "lastIHC": "2026-11-27",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 13,
       "ED2": 43
     },
@@ -1257,12 +1257,12 @@
     },
     {
       "tail": "N319RG",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-05",
       "lastED2": "2026-11-27",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 0,
       "ED2": 52
     },
@@ -2159,6 +2159,24 @@
     }
   ],
   "debriefs": [
+    {
+      "tail": "N319RG",
+      "date": "2026-12-04",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N270NN",
+      "date": "2026-12-04",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
     {
       "tail": "N750BD",
       "date": "2026-12-03",

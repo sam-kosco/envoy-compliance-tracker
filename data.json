@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T09:08:11.953244+00:00",
+  "generated": "2026-12-05T10:07:43.508754+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -91,12 +91,12 @@
     },
     {
       "tail": "N208AN",
-      "lastService": "2026-12-03",
+      "lastService": "2026-12-04",
       "lastED1": "2026-12-03",
       "lastED2": "2026-10-29",
-      "lastIHC": "2026-12-03",
-      "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 28,
       "ED2": 23
     },
@@ -1367,12 +1367,12 @@
     },
     {
       "tail": "N328DS",
-      "lastService": "2026-12-02",
+      "lastService": "2026-12-04",
       "lastED1": "2026-11-19",
       "lastED2": "2026-10-18",
-      "lastIHC": "2026-12-02",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-04",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 14,
       "ED2": 12
     },
@@ -1774,13 +1774,13 @@
     },
     {
       "tail": "N751AB",
-      "lastService": "2026-11-10",
-      "lastED1": "2026-10-30",
+      "lastService": "2026-12-04",
+      "lastED1": "2026-12-04",
       "lastED2": "2026-10-16",
-      "lastIHC": "2026-11-10",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": -6,
+      "lastIHC": "2026-12-04",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
+      "ED1": 29,
       "ED2": 10
     },
     {
@@ -2337,6 +2337,33 @@
       "location": "XNA",
       "IHC": 1,
       "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N328DS",
+      "date": "2026-12-04",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N208AN",
+      "date": "2026-12-04",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N751AB",
+      "date": "2026-12-04",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 1,
       "ED2": 0
     },
     {

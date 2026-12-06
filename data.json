@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T11:07:37.007636+00:00",
+  "generated": "2026-12-06T12:08:07.084438+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -113,12 +113,12 @@
     },
     {
       "tail": "N210NN",
-      "lastService": "2026-11-29",
+      "lastService": "2026-12-05",
       "lastED1": "2026-11-15",
       "lastED2": "2026-11-28",
-      "lastIHC": "2026-11-29",
-      "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
+      "lastIHC": "2026-12-05",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 9,
       "ED2": 52
     },
@@ -399,12 +399,12 @@
     },
     {
       "tail": "N236NN",
-      "lastService": "2026-12-04",
+      "lastService": "2026-12-05",
       "lastED1": "2026-11-16",
       "lastED2": "2026-11-21",
-      "lastIHC": "2026-12-04",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-05",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 10,
       "ED2": 45
     },
@@ -542,13 +542,13 @@
     },
     {
       "tail": "N249NN",
-      "lastService": "2026-12-01",
-      "lastED1": "2026-11-11",
+      "lastService": "2026-12-05",
+      "lastED1": "2026-12-05",
       "lastED2": "2026-11-11",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": 5,
+      "lastIHC": "2026-12-05",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
+      "ED1": 29,
       "ED2": 35
     },
     {
@@ -1103,12 +1103,12 @@
     },
     {
       "tail": "N305CL",
-      "lastService": "2026-12-04",
+      "lastService": "2026-12-05",
       "lastED1": "2026-11-26",
       "lastED2": "2026-11-26",
-      "lastIHC": "2026-12-04",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
+      "lastIHC": "2026-12-05",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 20,
       "ED2": 50
     },
@@ -1257,13 +1257,13 @@
     },
     {
       "tail": "N319RG",
-      "lastService": "2026-12-04",
-      "lastED1": "2026-11-05",
+      "lastService": "2026-12-05",
+      "lastED1": "2026-12-05",
       "lastED2": "2026-11-27",
-      "lastIHC": "2026-12-04",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": -1,
+      "lastIHC": "2026-12-05",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
+      "ED1": 29,
       "ED2": 51
     },
     {
@@ -1576,12 +1576,12 @@
     },
     {
       "tail": "N348RA",
-      "lastService": "2026-11-28",
+      "lastService": "2026-12-05",
       "lastED1": "2026-11-17",
       "lastED2": "2026-11-17",
-      "lastIHC": "2026-11-28",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
+      "lastIHC": "2026-12-05",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 11,
       "ED2": 41
     },
@@ -2290,6 +2290,60 @@
       "date": "2026-12-05",
       "name": "Bayleah Vogel",
       "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N305CL",
+      "date": "2026-12-05",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N319RG",
+      "date": "2026-12-05",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N249NN",
+      "date": "2026-12-05",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N210NN",
+      "date": "2026-12-05",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N236NN",
+      "date": "2026-12-05",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N348RA",
+      "date": "2026-12-05",
+      "name": "Damian Utley",
+      "location": "LIT",
       "IHC": 1,
       "ED1": 0,
       "ED2": 0

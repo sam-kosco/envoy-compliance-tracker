@@ -1,67 +1,61 @@
 {
-  "generated": "2026-12-05T15:07:40Z",
-  "night_of": "2026-12-04",
-  "capture_rate_pct": 68.0,
+  "generated": "2026-12-06T15:07:53Z",
+  "night_of": "2026-12-05",
+  "capture_rate_pct": 57.1,
   "totals": {
-    "ron": 50,
-    "captured": 34,
-    "missed": 16,
-    "extras": 2
+    "ron": 49,
+    "captured": 28,
+    "missed": 21,
+    "extras": 1
   },
   "locations": [
     {
       "location": "CAK",
       "ron": [
-        "N501BG",
-        "N507AE",
-        "N525AE",
+        "N509AE",
         "N541EA",
-        "N592NN"
+        "N619NN",
+        "N705PS"
       ],
       "cleaned": [
-        "N501BG",
-        "N507AE",
-        "N525AE",
-        "N541EA",
-        "N592NN"
+        "N509AE",
+        "N619NN",
+        "N705PS"
       ],
       "captured": [
-        "N501BG",
-        "N507AE",
-        "N525AE",
-        "N541EA",
-        "N592NN"
+        "N509AE",
+        "N619NN",
+        "N705PS"
       ],
-      "missed": [],
+      "missed": [
+        "N541EA"
+      ],
       "extras": [],
       "next_day_dated": []
     },
     {
       "location": "CLT",
       "ron": [
-        "N517AE",
-        "N520DC",
+        "N510AE",
+        "N530EA",
+        "N533AE",
         "N544EA",
-        "N545PB",
-        "N557NN",
-        "N596NN",
-        "N705PS"
+        "N563NN",
+        "N575NN",
+        "N577NN",
+        "N580NN"
       ],
-      "cleaned": [
-        "N545PB",
-        "N557NN",
-        "N596NN"
-      ],
-      "captured": [
-        "N545PB",
-        "N557NN",
-        "N596NN"
-      ],
+      "cleaned": [],
+      "captured": [],
       "missed": [
-        "N517AE",
-        "N520DC",
+        "N510AE",
+        "N530EA",
+        "N533AE",
         "N544EA",
-        "N705PS"
+        "N563NN",
+        "N575NN",
+        "N577NN",
+        "N580NN"
       ],
       "extras": [],
       "next_day_dated": []
@@ -69,88 +63,82 @@
     {
       "location": "CVG",
       "ron": [
-        "N564NN",
-        "N635NN",
-        "N645NN"
+        "N572NN",
+        "N588NN",
+        "N634NN"
       ],
       "cleaned": [
-        "N564NN",
-        "N635NN",
-        "N645NN",
-        "N710PS"
+        "N572NN",
+        "N588NN",
+        "N634NN"
       ],
       "captured": [
-        "N564NN",
-        "N635NN",
-        "N645NN"
+        "N572NN",
+        "N588NN",
+        "N634NN"
       ],
       "missed": [],
-      "extras": [
-        "N710PS"
-      ],
+      "extras": [],
       "next_day_dated": []
     },
     {
       "location": "DAY",
       "ron": [
-        "N509AE",
-        "N570NN",
+        "N511AE",
+        "N520DC",
+        "N555NN",
+        "N562NN",
         "N585NN",
-        "N588NN",
-        "N615NN",
-        "N632NN",
+        "N602NN",
+        "N633NN",
         "N636NN",
         "N719PS"
       ],
       "cleaned": [
-        "N509AE",
+        "N511AE",
         "N520DC",
-        "N570NN",
-        "N588NN",
-        "N615NN",
-        "N632NN",
-        "N636NN",
-        "N719PS"
+        "N555NN",
+        "N562NN",
+        "N602NN",
+        "N633NN",
+        "N636NN"
       ],
       "captured": [
-        "N509AE",
-        "N570NN",
-        "N588NN",
-        "N615NN",
-        "N632NN",
-        "N636NN",
-        "N719PS"
+        "N511AE",
+        "N520DC",
+        "N555NN",
+        "N562NN",
+        "N602NN",
+        "N633NN",
+        "N636NN"
       ],
       "missed": [
-        "N585NN"
+        "N585NN",
+        "N719PS"
       ],
-      "extras": [
-        "N520DC"
-      ],
+      "extras": [],
       "next_day_dated": []
     },
     {
       "location": "DCA",
       "ron": [
-        "N523AE",
-        "N534AE",
-        "N547NN",
-        "N613NN",
-        "N710PS",
-        "N718PS"
+        "N531EG",
+        "N532EA",
+        "N540EG",
+        "N549NN",
+        "N710PS"
       ],
       "cleaned": [
-        "N534AE"
+        "N531EG"
       ],
       "captured": [
-        "N534AE"
+        "N531EG"
       ],
       "missed": [
-        "N523AE",
-        "N547NN",
-        "N613NN",
-        "N710PS",
-        "N718PS"
+        "N532EA",
+        "N540EG",
+        "N549NN",
+        "N710PS"
       ],
       "extras": [],
       "next_day_dated": []
@@ -158,32 +146,30 @@
     {
       "location": "GSP",
       "ron": [
+        "N501BG",
         "N521AE",
-        "N535EA",
-        "N538EG",
-        "N551NN",
-        "N554NN",
-        "N562NN",
-        "N578NN",
-        "N582NN"
+        "N553NN",
+        "N582NN",
+        "N603NN",
+        "N631NN",
+        "N648NN"
       ],
       "cleaned": [
-        "N535EA",
-        "N538EG",
-        "N551NN",
-        "N554NN",
-        "N562NN"
+        "N501BG",
+        "N553NN",
+        "N603NN",
+        "N631NN",
+        "N648NN"
       ],
       "captured": [
-        "N535EA",
-        "N538EG",
-        "N551NN",
-        "N554NN",
-        "N562NN"
+        "N501BG",
+        "N553NN",
+        "N603NN",
+        "N631NN",
+        "N648NN"
       ],
       "missed": [
         "N521AE",
-        "N578NN",
         "N582NN"
       ],
       "extras": [],
@@ -192,22 +178,22 @@
     {
       "location": "ORF",
       "ron": [
-        "N543EA",
+        "N524AE",
+        "N559NN",
         "N587NN",
-        "N606NN",
-        "N639NN"
+        "N614NN"
       ],
       "cleaned": [
-        "N543EA",
+        "N524AE",
+        "N559NN",
         "N587NN",
-        "N606NN",
-        "N639NN"
+        "N614NN"
       ],
       "captured": [
-        "N543EA",
+        "N524AE",
+        "N559NN",
         "N587NN",
-        "N606NN",
-        "N639NN"
+        "N614NN"
       ],
       "missed": [],
       "extras": [],
@@ -216,38 +202,40 @@
     {
       "location": "TYS",
       "ron": [
-        "N511AE",
-        "N552NN",
+        "N513AE",
         "N558NN",
-        "N568NN",
-        "N584NN",
+        "N578NN",
+        "N581NN",
+        "N617NN",
+        "N618NN",
         "N640NN",
-        "N641NN",
         "N706PS",
         "N712PS"
       ],
       "cleaned": [
-        "N511AE",
-        "N552NN",
-        "N568NN",
-        "N584NN",
-        "N641NN",
+        "N513AE",
+        "N530EA",
+        "N578NN",
+        "N617NN",
+        "N618NN",
         "N712PS"
       ],
       "captured": [
-        "N511AE",
-        "N552NN",
-        "N568NN",
-        "N584NN",
-        "N641NN",
+        "N513AE",
+        "N578NN",
+        "N617NN",
+        "N618NN",
         "N712PS"
       ],
       "missed": [
         "N558NN",
+        "N581NN",
         "N640NN",
         "N706PS"
       ],
-      "extras": [],
+      "extras": [
+        "N530EA"
+      ],
       "next_day_dated": []
     }
   ]

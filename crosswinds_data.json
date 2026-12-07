@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T15:01:51.510620+00:00",
+  "generated": "2026-12-07T16:02:45.841051+00:00",
   "planes": [
     {
       "tail": "N351DC",
@@ -1705,13 +1705,20 @@
     },
     {
       "tail": "N141DK",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 4,
-      "lastClean": "2026-12-03",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-07",
       "lastLocation": "KLAN",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_894381f6ee524af2bcc77c12d9bf5ab8",
+          "date": "2026-12-07",
+          "location": "KLAN",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/1bf542775d0165dbdc22d5aa47f825af2a3872b36dcfea58fe6ba5955213d47d"
+        },
         {
           "audit_id": "audit_993b3a65c0c54668b739b9856f1d87f5",
           "date": "2026-12-03",
@@ -1739,25 +1746,25 @@
           "location": "KLAN",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/ed326dbc7c79b720052362e7538b62c0de2df4d97f57e62bab55c4838904f25d"
-        },
-        {
-          "audit_id": "audit_8ee6db4d3c714cf8a34204b5be6b9d25",
-          "date": "2026-11-15",
-          "location": "KLAN",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/43e5e6d2cd97068ac90fc604cf88dff5d41de6aca0049de3650539810327167d"
         }
       ]
     },
     {
       "tail": "N29FT",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 4,
-      "lastClean": "2026-12-03",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-07",
       "lastLocation": "KLAN",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_bf0656cc2daa4332955053751306600f",
+          "date": "2026-12-07",
+          "location": "KLAN",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/2dfa3c8ec5718938fd61cb0d0a97d241e1e35c258922884d87a96fed56a779e8"
+        },
         {
           "audit_id": "audit_3613c73741fb4d93ab16561f1165e4fc",
           "date": "2026-12-03",
@@ -1785,25 +1792,25 @@
           "location": "KLAN",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/48555c9ffe192c9a396de4145be4de10f82f087e7a6d5c781c3d89382e1b0497"
-        },
-        {
-          "audit_id": "audit_78b54bdfee5b42728b362c5608017f9b",
-          "date": "2026-11-13",
-          "location": "KLAN",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/0d0ee04dadfa572a3261bbece482a8d28a6137fc531f194b4478df656f79a2c6"
         }
       ]
     },
     {
       "tail": "N650KN",
-      "status": "noncompliant",
-      "count7d": 0,
-      "daysSinceLast": 10,
-      "lastClean": "2026-11-27",
+      "status": "soon",
+      "count7d": 1,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-07",
       "lastLocation": "KLAN",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_a8e233c65d4c45dca4c105d8cb81c861",
+          "date": "2026-12-07",
+          "location": "KLAN",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/93bcd82770038d1f1e07cacfe7e60b78b8bb88485b051a9e2b8053b17fe5fc18"
+        },
         {
           "audit_id": "audit_f645de73b6d149ef81e36a054f877bb0",
           "date": "2026-11-27",
@@ -1831,25 +1838,25 @@
           "location": "KLAN",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/f558873428278de6c5c4817a8f6ac2d740b10790348f84fbe8bdc6f3b09bf214"
-        },
-        {
-          "audit_id": "audit_a31a1f445dde4f7f96f7f226ac959e36",
-          "date": "2026-11-12",
-          "location": "KLAN",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/88d6cc3ee8b82d6d9958c650f0b5090c9fcaaa4accfc538b4a541bbd63be451c"
         }
       ]
     },
     {
       "tail": "N714KJ",
-      "status": "noncompliant",
-      "count7d": 0,
-      "daysSinceLast": 10,
-      "lastClean": "2026-11-27",
+      "status": "soon",
+      "count7d": 1,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-07",
       "lastLocation": "KLAN",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_b817a52c13a8469c9c591040881c1a44",
+          "date": "2026-12-07",
+          "location": "KLAN",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/ff3662cfd2d3e31d2b52cff99cc628d482e71f30c77f751959cba35b09d1832c"
+        },
         {
           "audit_id": "audit_7548683c34904e608c9ac325c27aedd7",
           "date": "2026-11-27",
@@ -1877,13 +1884,6 @@
           "location": "KLAN",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/d69522681d817d2bf0865e90459065475c8ce40257a276f0dce4b07090adb7b5"
-        },
-        {
-          "audit_id": "audit_a8a626ee317c44b59fc6922ee7b2f906",
-          "date": "2026-11-09",
-          "location": "KLAN",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/3e3bf0c2d4bce69241d0341693656ea37efa9e4a7a21b63b6f966dd637dadfe1"
         }
       ]
     }

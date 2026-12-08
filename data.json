@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T10:07:41.936134+00:00",
+  "generated": "2026-12-08T11:08:11.183916+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -157,12 +157,12 @@
     },
     {
       "tail": "N214NN",
-      "lastService": "2026-11-26",
+      "lastService": "2026-12-07",
       "lastED1": "2026-11-12",
       "lastED2": "2026-11-12",
-      "lastIHC": "2026-11-26",
+      "lastIHC": "2026-12-07",
       "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastTech": "Damian Utley",
       "ED1": 4,
       "ED2": 34
     },
@@ -344,12 +344,12 @@
     },
     {
       "tail": "N231AN",
-      "lastService": "2026-12-04",
+      "lastService": "2026-12-07",
       "lastED1": "2026-11-15",
       "lastED2": "2026-10-21",
-      "lastIHC": "2026-12-04",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-07",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 7,
       "ED2": 12
     },
@@ -905,14 +905,14 @@
     },
     {
       "tail": "N282NN",
-      "lastService": "2026-12-04",
-      "lastED1": "2026-11-07",
-      "lastED2": "2026-10-15",
-      "lastIHC": "2026-12-04",
-      "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
-      "ED1": -1,
-      "ED2": 6
+      "lastService": "2026-12-07",
+      "lastED1": "2026-12-07",
+      "lastED2": "2026-12-07",
+      "lastIHC": "2026-12-07",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N283NN",
@@ -1136,12 +1136,12 @@
     },
     {
       "tail": "N308LD",
-      "lastService": "2026-11-29",
+      "lastService": "2026-12-07",
       "lastED1": "2026-11-09",
       "lastED2": "2026-11-09",
-      "lastIHC": "2026-11-29",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-07",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 1,
       "ED2": 31
     },
@@ -1840,14 +1840,14 @@
     },
     {
       "tail": "N765ST",
-      "lastService": "2026-12-03",
-      "lastED1": "2026-10-10",
-      "lastED2": "2026-09-17",
-      "lastIHC": "2026-12-03",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": -29,
-      "ED2": -22
+      "lastService": "2026-12-07",
+      "lastED1": "2026-12-07",
+      "lastED2": "2026-12-07",
+      "lastIHC": "2026-12-07",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N766JM",
@@ -2071,12 +2071,12 @@
     },
     {
       "tail": "N789SS",
-      "lastService": "2026-12-06",
+      "lastService": "2026-12-07",
       "lastED1": "2026-11-20",
       "lastED2": "2026-11-24",
-      "lastIHC": "2026-12-06",
-      "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
+      "lastIHC": "2026-12-07",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 12,
       "ED2": 46
     },
@@ -2371,6 +2371,60 @@
       "date": "2026-12-07",
       "name": "Dvion Davis",
       "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N308LD",
+      "date": "2026-12-07",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N214NN",
+      "date": "2026-12-07",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N765ST",
+      "date": "2026-12-07",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N789SS",
+      "date": "2026-12-07",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N282NN",
+      "date": "2026-12-07",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N231AN",
+      "date": "2026-12-07",
+      "name": "Damian Utley",
+      "location": "LIT",
       "IHC": 1,
       "ED1": 0,
       "ED2": 0

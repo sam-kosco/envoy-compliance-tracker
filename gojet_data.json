@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T06:37:54.922746+00:00",
+  "generated": "2026-12-08T08:37:51.939661+00:00",
   "cycles": {
     "ED1": 60,
     "ED2": 60,
@@ -64,14 +64,14 @@
     },
     {
       "tail": "506",
-      "lastService": "2026-11-27",
+      "lastService": "2026-12-07",
       "lastED1": "2026-10-03",
       "lastED2": "2026-10-03",
       "lastCE": "2026-11-05",
-      "lastIHC": "2026-11-05",
+      "lastIHC": "2026-12-07",
       "lastRON": "2026-11-27",
       "lastLocation": "STL",
-      "lastTech": "Tiffany Hudson",
+      "lastTech": "Ursula Moffitt",
       "ED1": -6,
       "ED2": -6,
       "CE": 27
@@ -204,14 +204,14 @@
     },
     {
       "tail": "522",
-      "lastService": "2026-12-04",
+      "lastService": "2026-12-07",
       "lastED1": "2026-11-12",
       "lastED2": "2026-11-12",
       "lastCE": "2026-11-12",
       "lastIHC": "2026-11-27",
-      "lastRON": "2026-12-04",
+      "lastRON": "2026-12-07",
       "lastLocation": "STL",
-      "lastTech": "Tiffany Hudson",
+      "lastTech": "Ursula Moffitt",
       "ED1": 34,
       "ED2": 34,
       "CE": 34
@@ -554,12 +554,12 @@
     },
     {
       "tail": "553",
-      "lastService": "2026-11-14",
+      "lastService": "2026-12-07",
       "lastED1": "2026-11-14",
       "lastED2": "2026-11-14",
       "lastCE": "2026-11-06",
       "lastIHC": "2026-11-14",
-      "lastRON": "2026-11-06",
+      "lastRON": "2026-12-07",
       "lastLocation": "STL",
       "lastTech": "Ursula Moffitt",
       "ED1": 36,
@@ -866,6 +866,39 @@
       "CE": 0,
       "IHC": 0,
       "RON": 1
+    },
+    {
+      "tail": "553",
+      "date": "2026-12-07",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 0,
+      "RON": 1
+    },
+    {
+      "tail": "522",
+      "date": "2026-12-07",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 0,
+      "RON": 1
+    },
+    {
+      "tail": "506",
+      "date": "2026-12-07",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 1,
+      "RON": 0
     },
     {
       "tail": "554",

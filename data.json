@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T09:07:36.729801+00:00",
+  "generated": "2026-12-09T17:07:32.986499+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -344,13 +344,13 @@
     },
     {
       "tail": "N231AN",
-      "lastService": "2026-12-07",
-      "lastED1": "2026-11-15",
+      "lastService": "2026-12-08",
+      "lastED1": "2026-12-08",
       "lastED2": "2026-10-21",
-      "lastIHC": "2026-12-07",
+      "lastIHC": "2026-12-08",
       "lastLocation": "LIT",
       "lastTech": "Damian Utley",
-      "ED1": 6,
+      "ED1": 29,
       "ED2": 11
     },
     {
@@ -454,13 +454,13 @@
     },
     {
       "tail": "N241NN",
-      "lastService": "2026-12-07",
-      "lastED1": "2026-11-06",
+      "lastService": "2026-12-08",
+      "lastED1": "2026-12-08",
       "lastED2": "2026-11-14",
-      "lastIHC": "2026-12-07",
-      "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
-      "ED1": -3,
+      "lastIHC": "2026-12-08",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
+      "ED1": 29,
       "ED2": 35
     },
     {
@@ -509,12 +509,12 @@
     },
     {
       "tail": "N246NN",
-      "lastService": "2026-12-06",
+      "lastService": "2026-12-08",
       "lastED1": "2026-11-29",
       "lastED2": "2026-11-26",
-      "lastIHC": "2026-12-06",
-      "lastLocation": "CVG",
-      "lastTech": "Dvion Davis",
+      "lastIHC": "2026-12-08",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 20,
       "ED2": 47
     },
@@ -1224,14 +1224,14 @@
     },
     {
       "tail": "N316GS",
-      "lastService": "2026-11-19",
+      "lastService": "2026-12-08",
       "lastED1": "2026-11-18",
-      "lastED2": "2026-09-28",
-      "lastIHC": "2026-11-19",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastED2": "2026-12-08",
+      "lastIHC": "2026-12-08",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 9,
-      "ED2": -12
+      "ED2": 59
     },
     {
       "tail": "N317TB",
@@ -1521,12 +1521,12 @@
     },
     {
       "tail": "N342KR",
-      "lastService": "2026-12-04",
+      "lastService": "2026-12-08",
       "lastED1": "2026-11-22",
       "lastED2": "2026-11-03",
-      "lastIHC": "2026-12-04",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-08",
+      "lastLocation": "LIT",
+      "lastTech": "Damian Utley",
       "ED1": 13,
       "ED2": 24
     },
@@ -2340,33 +2340,6 @@
       "ED2": 0
     },
     {
-      "tail": "N784DP",
-      "date": "2026-12-08",
-      "name": "Sellers Davis",
-      "location": "CVG",
-      "IHC": 1,
-      "ED1": 0,
-      "ED2": 0
-    },
-    {
-      "tail": "N337MR",
-      "date": "2026-12-08",
-      "name": "Ashley Burke",
-      "location": "XNA",
-      "IHC": 1,
-      "ED1": 0,
-      "ED2": 0
-    },
-    {
-      "tail": "N223NN",
-      "date": "2026-12-08",
-      "name": "Ashley Burke",
-      "location": "XNA",
-      "IHC": 1,
-      "ED1": 0,
-      "ED2": 0
-    },
-    {
       "tail": "N238NN",
       "date": "2026-12-08",
       "name": "Ashley Burke",
@@ -2398,6 +2371,51 @@
       "date": "2026-12-08",
       "name": "Sellers Davis",
       "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N316GS",
+      "date": "2026-12-08",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 1
+    },
+    {
+      "tail": "N241NN",
+      "date": "2026-12-08",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N231AN",
+      "date": "2026-12-08",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N246NN",
+      "date": "2026-12-08",
+      "name": "Damian Utley",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N342KR",
+      "date": "2026-12-08",
+      "name": "Damian Utley",
+      "location": "LIT",
       "IHC": 1,
       "ED1": 0,
       "ED2": 0

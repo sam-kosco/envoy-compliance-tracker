@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T03:01:43.226926+00:00",
+  "generated": "2026-12-09T04:02:14.148699+00:00",
   "planes": [
     {
       "tail": "N351DC",
@@ -647,13 +647,20 @@
     },
     {
       "tail": "N582DC",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_5defe9d70a9b49a39ded1db2173919cc",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/33d029297e1000f0b3b58409fba37b918d9f195faf884bf94b4ae518d930f7f4"
+        },
         {
           "audit_id": "audit_b161c372df634301bd99b95766e11d69",
           "date": "2026-12-04",
@@ -681,25 +688,25 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/b5984d0fec417d36da65f562fd08f896f0bad335c6108bf27577d2b470f20ebe"
-        },
-        {
-          "audit_id": "audit_61f554ef7e38466dbf13d96fcb487f91",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/648a7e050877ec8d6748f351051f7efe7ebe28ecdf8a74b5e4f225301c81ae7f"
         }
       ]
     },
     {
       "tail": "N572CW",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_af6528b018cf435da95b8a92d2633d52",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/fd2c0016f32b930ead5e159d51ed5ba4dc10e0bc85d1ad97cba352667e86482c"
+        },
         {
           "audit_id": "audit_9597de99a7464effba95070738bd7fca",
           "date": "2026-12-04",
@@ -727,13 +734,6 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/6558e39e6640240f31155a84a6220d2aad3e688dc21afe519f72ad40a4110cf8"
-        },
-        {
-          "audit_id": "audit_28ca771eab4a4aa989504f83c68789ff",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/5f80a0e99dbb5eca641f759007af8f5414c51bd2a5c6c93dfaafb783aa5c180c"
         }
       ]
     },
@@ -785,13 +785,20 @@
     },
     {
       "tail": "N618DC",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_6010d1a09598401f8d5efd5deb792bd4",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/33c7902421aab1567e9d09604fd8cc08110d537fd2b056eecb6a3c39d2bc8cbc"
+        },
         {
           "audit_id": "audit_564d5928b083470bb14ccf9b2d2b1e44",
           "date": "2026-12-04",
@@ -819,25 +826,25 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/8156358f4d83d1cb260342678c0f3abce0e95715e99435d5c5af16284f84582d"
-        },
-        {
-          "audit_id": "audit_90a209d8fc15422e834d986dac81f7bb",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/a9943b9bdf3de44bbb500ff8f7673a92c50a10da8ba2d02a6ffb6ba4dd5da7c8"
         }
       ]
     },
     {
       "tail": "N595GL",
-      "status": "noncompliant",
-      "count7d": 0,
-      "daysSinceLast": 104,
-      "lastClean": "2026-08-27",
+      "status": "soon",
+      "count7d": 1,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_79679e3bf18b46818f9b7a25df1b6e14",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/c058705478152c15ef5d9f193171b1faba6389aafa2452f168c08e527519c74a"
+        },
         {
           "audit_id": "audit_ba10f6d2ffd64f86aca44b4361bf902e",
           "date": "2026-08-27",
@@ -865,25 +872,25 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/5107dd93eb383e71030c2d0f5922bdb1f2fe5b87af17c5528d2c54d29985663e"
-        },
-        {
-          "audit_id": "audit_1dfe4624d8d54658969d5235fb9f1d7f",
-          "date": "2026-08-14",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/92faaacec58e02d19bad47af73fe2a0dc2adc1786fbf89551a44e95fbe812984"
         }
       ]
     },
     {
       "tail": "N267DC",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_be2da3ed82de4ea6931c037fcabf29e7",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/07f12186542c8da10be7511965428539dfe64d4247e7531f6c2dbfda4db255f5"
+        },
         {
           "audit_id": "audit_e6671ade1e4b4139a500c41e59c0fe80",
           "date": "2026-12-04",
@@ -911,25 +918,25 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/43bbaceb60570ee227bb0d14bbb7f3d72867f5d433bd9ede1891ef5c16ebbcfb"
-        },
-        {
-          "audit_id": "audit_294406400b874b06b02e1fe6dc84a296",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/e9ea1443c189ad20626c7b4b92b7d268b051c52d706aeb8aa47356aef244afb9"
         }
       ]
     },
     {
       "tail": "N150PT",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_3f5eeb43fed14342a0e61cd39c7fb2d1",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/e9227c9fe451faa726d9a3a43c126b9d7f89a0a538731df24ce9bc999b255aea"
+        },
         {
           "audit_id": "audit_f224a3c6d6f24772a9db28ce3c6a734e",
           "date": "2026-12-04",
@@ -957,25 +964,25 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/4b3909e11e61a639f9a5343876291c324356a9dbb55ef0d4680705f32ccb45a9"
-        },
-        {
-          "audit_id": "audit_cf68ffecbb924c96b3382e3c4781fd7f",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/2a53f93d6c4531e4ce3d94528c8656dfeacde6306b772867328835e1ff3e0f07"
         }
       ]
     },
     {
       "tail": "N557DS",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_a18e3adf77144233914a39b3a88dd857",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/6c105c7489d64e27f4ae3ec158fee079aace1653e62ca463a928d0747551cd9a"
+        },
         {
           "audit_id": "audit_d49c4538266e42ff9ae3a1607fe4d1a3",
           "date": "2026-12-04",
@@ -1003,13 +1010,6 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/a5ce0e4af2dfd689b0ead75d76c702e1026cb95732763e78263b8cd3b0a62361"
-        },
-        {
-          "audit_id": "audit_de7eea2043374ac2bc3ae1661c139859",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/e7415c91a9335cb6639ba4e808e689b034c048bb9c43ce3363d51454d29a1c60"
         }
       ]
     },
@@ -1061,13 +1061,20 @@
     },
     {
       "tail": "N599DC",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_1c3e6791b063416192ecd7baa431d67e",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/1e141ef2575066949a98401ac693769c4b718095528ea01cded8008813d2ef5c"
+        },
         {
           "audit_id": "audit_9f32d297da7140228fa0da184898d280",
           "date": "2026-12-04",
@@ -1095,25 +1102,25 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/25d9dafec9d8d5596fb5f97a4f9399cc0cdb20e689a9a4c4057a1d5f6b32b6ec"
-        },
-        {
-          "audit_id": "audit_45f47198a3524b00bf2afa65ece6c274",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/00254846d3de72a457fe7a04b38505e971d8cb24a1e455ba449d7d2871422859"
         }
       ]
     },
     {
       "tail": "N11ZM",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-04",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-09",
       "lastLocation": "KOZW",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_906de86a3d6f4c63979fa010b37c58ac",
+          "date": "2026-12-09",
+          "location": "KOZW",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/a0a3bf17296c1d4c5c2c9b7d5a661f695c814c63eb7fbb5b9b09ecd47c682bf4"
+        },
         {
           "audit_id": "audit_eb024a9b20074f36b86f2709e83188f1",
           "date": "2026-12-04",
@@ -1141,13 +1148,6 @@
           "location": "KOZW",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/2d6fd3b2bfc73faa7e01f0cdb6f510395765a2a6e56de73be8ef7a89fcf63428"
-        },
-        {
-          "audit_id": "audit_978a8fa9e84b48c3bdb3fb2014979ffb",
-          "date": "2026-11-18",
-          "location": "KOZW",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/0b574e1b7f294ce28c908d4e04d134edb18159ad05c5b899cd241303a0e01d32"
         }
       ]
     },

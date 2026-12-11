@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T06:07:24.557352+00:00",
+  "generated": "2026-12-11T07:07:40.093485+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -278,14 +278,14 @@
     },
     {
       "tail": "N225NN",
-      "lastService": "2026-12-07",
-      "lastED1": "2026-11-01",
-      "lastED2": "2026-10-08",
-      "lastIHC": "2026-12-07",
-      "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
-      "ED1": -10,
-      "ED2": -4
+      "lastService": "2026-12-10",
+      "lastED1": "2026-12-10",
+      "lastED2": "2026-12-10",
+      "lastIHC": "2026-12-10",
+      "lastLocation": "CMH",
+      "lastTech": "Tanaija Price",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N226NN",
@@ -575,12 +575,12 @@
     },
     {
       "tail": "N252NN",
-      "lastService": "2026-12-05",
+      "lastService": "2026-12-10",
       "lastED1": "2026-11-20",
       "lastED2": "2026-11-30",
-      "lastIHC": "2026-12-05",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-10",
+      "lastLocation": "CMH",
+      "lastTech": "Tanaija Price",
       "ED1": 9,
       "ED2": 49
     },
@@ -1059,14 +1059,14 @@
     },
     {
       "tail": "N300LK",
-      "lastService": "2026-12-09",
-      "lastED1": "2026-10-31",
-      "lastED2": "2026-09-30",
-      "lastIHC": "2026-12-09",
-      "lastLocation": "CVG",
-      "lastTech": "Sellers Davis",
-      "ED1": -11,
-      "ED2": -12
+      "lastService": "2026-12-10",
+      "lastED1": "2026-12-10",
+      "lastED2": "2026-12-10",
+      "lastIHC": "2026-12-10",
+      "lastLocation": "CMH",
+      "lastTech": "Tanaija Price",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N302RN",
@@ -1125,12 +1125,12 @@
     },
     {
       "tail": "N307LH",
-      "lastService": "2026-12-05",
+      "lastService": "2026-12-10",
       "lastED1": "2026-11-22",
       "lastED2": "2026-11-22",
-      "lastIHC": "2026-12-05",
+      "lastIHC": "2026-12-10",
       "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
+      "lastTech": "Tanaija Price",
       "ED1": 11,
       "ED2": 41
     },
@@ -1664,13 +1664,13 @@
     },
     {
       "tail": "N740MR",
-      "lastService": "2026-12-09",
-      "lastED1": "2026-11-24",
+      "lastService": "2026-12-10",
+      "lastED1": "2026-12-10",
       "lastED2": "2026-10-05",
-      "lastIHC": "2026-12-09",
+      "lastIHC": "2026-12-10",
       "lastLocation": "DFW",
       "lastTech": "Aunyae Morrison",
-      "ED1": 13,
+      "ED1": 29,
       "ED2": -7
     },
     {
@@ -1697,12 +1697,12 @@
     },
     {
       "tail": "N743MB",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-10",
       "lastED1": "2026-11-04",
       "lastED2": "2026-12-01",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "SGF",
-      "lastTech": "Steven Wilson",
+      "lastIHC": "2026-12-10",
+      "lastLocation": "CMH",
+      "lastTech": "Tanaija Price",
       "ED1": -7,
       "ED2": 50
     },
@@ -2126,13 +2126,13 @@
     },
     {
       "tail": "N798CC",
-      "lastService": "2026-12-09",
-      "lastED1": "2026-11-02",
+      "lastService": "2026-12-10",
+      "lastED1": "2026-12-10",
       "lastED2": "2026-11-02",
-      "lastIHC": "2026-12-09",
+      "lastIHC": "2026-12-10",
       "lastLocation": "DFW",
       "lastTech": "Aunyae Morrison",
-      "ED1": -9,
+      "ED1": 29,
       "ED2": 21
     },
     {
@@ -2159,6 +2159,51 @@
     }
   ],
   "debriefs": [
+    {
+      "tail": "N225NN",
+      "date": "2026-12-10",
+      "name": "Tanaija Price",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N252NN",
+      "date": "2026-12-10",
+      "name": "Tanaija Price",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N300LK",
+      "date": "2026-12-10",
+      "name": "Tanaija Price",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N307LH",
+      "date": "2026-12-10",
+      "name": "Tanaija Price",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N743MB",
+      "date": "2026-12-10",
+      "name": "Tanaija Price",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
     {
       "tail": "N312BT",
       "date": "2026-12-10",
@@ -2193,6 +2238,24 @@
       "location": "DFW",
       "IHC": 1,
       "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N740MR",
+      "date": "2026-12-10",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N798CC",
+      "date": "2026-12-10",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 1,
       "ED2": 0
     },
     {

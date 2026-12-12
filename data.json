@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T07:07:35.772827+00:00",
+  "generated": "2026-12-12T08:07:51.423525+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -223,12 +223,12 @@
     },
     {
       "tail": "N220NN",
-      "lastService": "2026-11-30",
+      "lastService": "2026-12-11",
       "lastED1": "2026-11-17",
       "lastED2": "2026-10-16",
-      "lastIHC": "2026-11-30",
-      "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
+      "lastIHC": "2026-12-11",
+      "lastLocation": "CMH",
+      "lastTech": "Darian Eiland",
       "ED1": 5,
       "ED2": 3
     },
@@ -267,13 +267,13 @@
     },
     {
       "tail": "N224NN",
-      "lastService": "2026-12-03",
-      "lastED1": "2026-11-06",
+      "lastService": "2026-12-11",
+      "lastED1": "2026-12-11",
       "lastED2": "2026-11-06",
-      "lastIHC": "2026-12-03",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
-      "ED1": -6,
+      "lastIHC": "2026-12-11",
+      "lastLocation": "CMH",
+      "lastTech": "Darian Eiland",
+      "ED1": 29,
       "ED2": 24
     },
     {
@@ -366,12 +366,12 @@
     },
     {
       "tail": "N233NN",
-      "lastService": "2026-12-02",
+      "lastService": "2026-12-11",
       "lastED1": "2026-11-24",
       "lastED2": "2026-10-17",
-      "lastIHC": "2026-12-02",
-      "lastLocation": "CVG",
-      "lastTech": "Sellers Davis",
+      "lastIHC": "2026-12-11",
+      "lastLocation": "CMH",
+      "lastTech": "Darian Eiland",
       "ED1": 12,
       "ED2": 4
     },
@@ -1708,10 +1708,10 @@
     },
     {
       "tail": "N744DB",
-      "lastService": "2026-12-05",
+      "lastService": "2026-12-11",
       "lastED1": "2026-11-26",
       "lastED2": "2026-10-22",
-      "lastIHC": "2026-12-05",
+      "lastIHC": "2026-12-11",
       "lastLocation": "CMH",
       "lastTech": "Darian Eiland",
       "ED1": 14,
@@ -2170,6 +2170,42 @@
     }
   ],
   "debriefs": [
+    {
+      "tail": "N224NN",
+      "date": "2026-12-11",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N220NN",
+      "date": "2026-12-11",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N233NN",
+      "date": "2026-12-11",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N744DB",
+      "date": "2026-12-11",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
     {
       "tail": "N225NN",
       "date": "2026-12-10",

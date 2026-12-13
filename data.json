@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T11:07:41.066463+00:00",
+  "generated": "2026-12-13T22:08:06.310545+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -575,12 +575,12 @@
     },
     {
       "tail": "N252NN",
-      "lastService": "2026-12-10",
+      "lastService": "2026-12-12",
       "lastED1": "2026-11-20",
       "lastED2": "2026-11-30",
-      "lastIHC": "2026-12-10",
+      "lastIHC": "2026-12-12",
       "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
+      "lastTech": "Darian Eiland",
       "ED1": 7,
       "ED2": 47
     },
@@ -751,12 +751,12 @@
     },
     {
       "tail": "N268NN",
-      "lastService": "2026-12-07",
+      "lastService": "2026-12-12",
       "lastED1": "2026-11-30",
       "lastED2": "2026-10-19",
-      "lastIHC": "2026-12-07",
+      "lastIHC": "2026-12-12",
       "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
+      "lastTech": "Darian Eiland",
       "ED1": 17,
       "ED2": 5
     },
@@ -1290,12 +1290,12 @@
     },
     {
       "tail": "N322RC",
-      "lastService": "2026-12-01",
+      "lastService": "2026-12-12",
       "lastED1": "2026-11-06",
       "lastED2": "2026-09-18",
-      "lastIHC": "2026-12-01",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-12",
+      "lastLocation": "CMH",
+      "lastTech": "Darian Eiland",
       "ED1": -7,
       "ED2": -26
     },
@@ -1510,12 +1510,12 @@
     },
     {
       "tail": "N341MB",
-      "lastService": "2026-12-08",
+      "lastService": "2026-12-12",
       "lastED1": "2026-11-22",
       "lastED2": "2026-10-26",
-      "lastIHC": "2026-12-08",
+      "lastIHC": "2026-12-12",
       "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
+      "lastTech": "Darian Eiland",
       "ED1": 9,
       "ED2": 12
     },
@@ -1917,12 +1917,12 @@
     },
     {
       "tail": "N774JG",
-      "lastService": "2026-12-06",
+      "lastService": "2026-12-12",
       "lastED1": "2026-11-20",
       "lastED2": "2026-08-24",
-      "lastIHC": "2026-12-06",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
+      "lastIHC": "2026-12-12",
+      "lastLocation": "CMH",
+      "lastTech": "Darian Eiland",
       "ED1": 7,
       "ED2": -51
     },
@@ -2373,6 +2373,51 @@
       "date": "2026-12-12",
       "name": "Damian Utley",
       "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N774JG",
+      "date": "2026-12-12",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N322RC",
+      "date": "2026-12-12",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N268NN",
+      "date": "2026-12-12",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N252NN",
+      "date": "2026-12-12",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N341MB",
+      "date": "2026-12-12",
+      "name": "Darian Eiland",
+      "location": "CMH",
       "IHC": 1,
       "ED1": 0,
       "ED2": 0

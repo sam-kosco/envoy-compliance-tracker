@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T10:08:08.541199+00:00",
+  "generated": "2026-12-14T11:07:28.239498+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -113,13 +113,13 @@
     },
     {
       "tail": "N210NN",
-      "lastService": "2026-12-05",
-      "lastED1": "2026-11-15",
+      "lastService": "2026-12-13",
+      "lastED1": "2026-12-13",
       "lastED2": "2026-11-28",
-      "lastIHC": "2026-12-05",
+      "lastIHC": "2026-12-13",
       "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
-      "ED1": 1,
+      "lastTech": "Erica Griffin",
+      "ED1": 29,
       "ED2": 44
     },
     {
@@ -234,12 +234,12 @@
     },
     {
       "tail": "N221NN",
-      "lastService": "2026-12-12",
+      "lastService": "2026-12-13",
       "lastED1": "2026-12-08",
       "lastED2": "2026-11-18",
-      "lastIHC": "2026-12-12",
-      "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 24,
       "ED2": 34
     },
@@ -355,12 +355,12 @@
     },
     {
       "tail": "N232NN",
-      "lastService": "2026-12-10",
+      "lastService": "2026-12-13",
       "lastED1": "2026-12-04",
       "lastED2": "2026-12-04",
-      "lastIHC": "2026-12-10",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 20,
       "ED2": 50
     },
@@ -586,12 +586,12 @@
     },
     {
       "tail": "N253NN",
-      "lastService": "2026-12-08",
+      "lastService": "2026-12-13",
       "lastED1": "2026-11-17",
       "lastED2": "2026-11-17",
-      "lastIHC": "2026-12-08",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 3,
       "ED2": 33
     },
@@ -916,12 +916,12 @@
     },
     {
       "tail": "N283NN",
-      "lastService": "2026-12-12",
+      "lastService": "2026-12-13",
       "lastED1": "2026-12-12",
       "lastED2": "2026-11-15",
-      "lastIHC": "2026-12-12",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 28,
       "ED2": 31
     },
@@ -1081,12 +1081,12 @@
     },
     {
       "tail": "N303DD",
-      "lastService": "2026-12-08",
+      "lastService": "2026-12-13",
       "lastED1": "2026-12-07",
       "lastED2": "2026-10-26",
-      "lastIHC": "2026-12-08",
-      "lastLocation": "SGF",
-      "lastTech": "steven wilson",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 23,
       "ED2": 11
     },
@@ -1312,12 +1312,12 @@
     },
     {
       "tail": "N324ES",
-      "lastService": "2026-12-12",
+      "lastService": "2026-12-13",
       "lastED1": "2026-12-07",
       "lastED2": "2026-12-07",
-      "lastIHC": "2026-12-12",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 23,
       "ED2": 53
     },
@@ -1488,14 +1488,14 @@
     },
     {
       "tail": "N339HG",
-      "lastService": "2026-12-09",
-      "lastED1": "2026-11-20",
-      "lastED2": "2026-10-18",
-      "lastIHC": "2026-12-09",
-      "lastLocation": "XNA",
-      "lastTech": "David Awe",
-      "ED1": 6,
-      "ED2": 3
+      "lastService": "2026-12-13",
+      "lastED1": "2026-12-13",
+      "lastED2": "2026-12-13",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N340TC",
@@ -1642,12 +1642,12 @@
     },
     {
       "tail": "N354CG",
-      "lastService": "2026-12-06",
+      "lastService": "2026-12-13",
       "lastED1": "2026-12-02",
       "lastED2": "2026-12-02",
-      "lastIHC": "2026-12-06",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
+      "lastIHC": "2026-12-13",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 18,
       "ED2": 48
     },
@@ -2405,6 +2405,51 @@
       "ED2": 0
     },
     {
+      "tail": "N339HG",
+      "date": "2026-12-13",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N324ES",
+      "date": "2026-12-13",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N354CG",
+      "date": "2026-12-13",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N210NN",
+      "date": "2026-12-13",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N221NN",
+      "date": "2026-12-13",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N772MR",
       "date": "2026-12-13",
       "name": "Nadia Johnson",
@@ -2424,6 +2469,51 @@
     },
     {
       "tail": "N289MW",
+      "date": "2026-12-13",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N283NN",
+      "date": "2026-12-13",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N217NN",
+      "date": "2026-12-13",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N232NN",
+      "date": "2026-12-13",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N303DD",
+      "date": "2026-12-13",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N253NN",
       "date": "2026-12-13",
       "name": "Nadia Johnson",
       "location": "DFW",

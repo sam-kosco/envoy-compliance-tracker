@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T13:07:30.057809+00:00",
+  "generated": "2026-12-14T18:08:10.611210+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -194,8 +194,8 @@
       "lastED1": "2026-11-28",
       "lastED2": "2026-11-30",
       "lastIHC": "2026-12-13",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 14,
       "ED2": 46
     },
@@ -663,14 +663,14 @@
     },
     {
       "tail": "N260NN",
-      "lastService": "2026-12-11",
+      "lastService": "2026-12-12",
       "lastED1": "2026-12-09",
-      "lastED2": "2026-12-11",
-      "lastIHC": "2026-12-11",
+      "lastED2": "2026-12-12",
+      "lastIHC": "2026-12-12",
       "lastLocation": "XNA",
       "lastTech": "Ashley Burke",
       "ED1": 25,
-      "ED2": 57
+      "ED2": 58
     },
     {
       "tail": "N261NN",
@@ -2342,15 +2342,6 @@
       "ED2": 0
     },
     {
-      "tail": "N217NN",
-      "date": "2026-12-13",
-      "name": "Jeffrey Crookshanks",
-      "location": "SGF",
-      "IHC": 1,
-      "ED1": 0,
-      "ED2": 0
-    },
-    {
       "tail": "N780AH",
       "date": "2026-12-13",
       "name": "Jeffrey Crookshanks",
@@ -2565,6 +2556,15 @@
       "IHC": 1,
       "ED1": 0,
       "ED2": 0
+    },
+    {
+      "tail": "N260NN",
+      "date": "2026-12-12",
+      "name": "Ashley Burke",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 1
     },
     {
       "tail": "N205NN",
@@ -3132,15 +3132,6 @@
       "IHC": 1,
       "ED1": 0,
       "ED2": 0
-    },
-    {
-      "tail": "N260NN",
-      "date": "2026-12-11",
-      "name": "Ashley Burke",
-      "location": "XNA",
-      "IHC": 1,
-      "ED1": 0,
-      "ED2": 1
     },
     {
       "tail": "N792JB",

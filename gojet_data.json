@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T07:37:46.612191+00:00",
+  "generated": "2026-12-14T08:38:07.350573+00:00",
   "cycles": {
     "ED1": 60,
     "ED2": 60,
@@ -498,12 +498,12 @@
     },
     {
       "tail": "549",
-      "lastService": "2026-12-08",
+      "lastService": "2026-12-13",
       "lastED1": "2026-10-06",
       "lastED2": "2026-10-06",
       "lastCE": "2026-09-30",
       "lastIHC": "2026-08-06",
-      "lastRON": "2026-12-08",
+      "lastRON": "2026-12-13",
       "lastLocation": "STL",
       "lastTech": "Ursula Moffitt",
       "ED1": -9,
@@ -512,11 +512,11 @@
     },
     {
       "tail": "550",
-      "lastService": "2026-11-17",
+      "lastService": "2026-12-13",
       "lastED1": "2026-10-13",
       "lastED2": "2026-10-13",
       "lastCE": "2026-10-13",
-      "lastIHC": "2026-11-10",
+      "lastIHC": "2026-12-13",
       "lastRON": "2026-11-17",
       "lastLocation": "STL",
       "lastTech": "Ursula Moffitt",
@@ -666,11 +666,11 @@
     },
     {
       "tail": "564",
-      "lastService": "2026-11-17",
+      "lastService": "2026-12-13",
       "lastED1": "2026-10-08",
       "lastED2": "2026-10-08",
       "lastCE": "2026-10-08",
-      "lastIHC": "2026-11-11",
+      "lastIHC": "2026-12-13",
       "lastRON": "2026-11-17",
       "lastLocation": "STL",
       "lastTech": "Ursula Moffitt",
@@ -877,6 +877,39 @@
       "CE": 1,
       "IHC": 0,
       "RON": 1
+    },
+    {
+      "tail": "549",
+      "date": "2026-12-13",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 0,
+      "RON": 1
+    },
+    {
+      "tail": "564",
+      "date": "2026-12-13",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 1,
+      "RON": 0
+    },
+    {
+      "tail": "550",
+      "date": "2026-12-13",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 1,
+      "RON": 0
     },
     {
       "tail": "542",

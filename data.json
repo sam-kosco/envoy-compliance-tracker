@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T10:07:28.076359+00:00",
+  "generated": "2026-12-16T11:07:51.953825+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -1103,12 +1103,12 @@
     },
     {
       "tail": "N305CL",
-      "lastService": "2026-12-05",
+      "lastService": "2026-12-15",
       "lastED1": "2026-11-26",
       "lastED2": "2026-11-26",
-      "lastIHC": "2026-12-05",
-      "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
+      "lastIHC": "2026-12-15",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 10,
       "ED2": 40
     },
@@ -2518,6 +2518,15 @@
     },
     {
       "tail": "N255NN",
+      "date": "2026-12-15",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N305CL",
       "date": "2026-12-15",
       "name": "Nadia Johnson",
       "location": "DFW",

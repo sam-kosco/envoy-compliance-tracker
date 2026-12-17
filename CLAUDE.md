@@ -152,9 +152,16 @@ APU Wash, Landing Gear Bay Wash, Partial Belly Wash (JSON keys `APU` /
 `LG` / `BELLY`), with location per visit. Locations: MCO, JFK, FLL.
 `jetblue_generate_data.py` (supports `JETBLUE_LOCAL_XLSX=<path>` for local
 runs) → `jetblue_data.json`, refreshed hourly by `jetblue_data_refresh.yml`
-(dispatcher :57, Monitoring/schedules.json). **No Work Order tab and no
-tail management workflow yet** (Sam, 2026-12-16 — add tails by editing
-Sheet1's `Reg #` column; an admin story comes later).
+(dispatcher :57, Monitoring/schedules.json). Topline "APU Washes
+Completed" / "Scheduled & Cancelled" stats are **monthly averages over a
+6-month lookback** (Sam, 2026-12-16), computed client-side from the
+debrief list. The page is a platform fleet (single Fleet Tracker tab,
+like Crosswinds) and its public client URL is the platform proxy
+**`/t/jetblue`** — JetBlue is deliberately NOT in mirror.yml's
+workflow_run list (the legacy sam-kosco mirror is not its public URL).
+**No Work Order tab and no tail management workflow yet** (Sam,
+2026-12-16 — add tails by editing Sheet1's `Reg #` column; an admin
+story comes later).
 
 ---
 

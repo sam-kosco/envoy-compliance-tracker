@@ -174,8 +174,8 @@ if(location.hash.indexOf("embed=1")>-1)document.documentElement.setAttribute("da
   <div class="stat-strip col-full">
     <div class="stat-card s-total"><div class="stat-label">Total Aircraft</div><div class="stat-value" id="stat-total">—</div><div class="stat-sub">on roster</div></div>
     <div class="stat-card s-red"><div class="stat-label">Never APU Washed</div><div class="stat-value" id="stat-never">—</div><div class="stat-sub">top of the priority list</div></div>
-    <div class="stat-card s-green"><div class="stat-label">APU Washes Completed</div><div class="stat-value" id="stat-done">—</div><div class="stat-sub">all time</div></div>
-    <div class="stat-card s-amber"><div class="stat-label">Scheduled &amp; Cancelled</div><div class="stat-value" id="stat-cxl">—</div><div class="stat-sub">billing only — not ranked</div></div>
+    <div class="stat-card s-green"><div class="stat-label">APU Washes Completed</div><div class="stat-value" id="stat-done">—</div><div class="stat-sub">per month · 6-month lookback</div></div>
+    <div class="stat-card s-amber"><div class="stat-label">Scheduled &amp; Cancelled</div><div class="stat-value" id="stat-cxl">—</div><div class="stat-sub">per month · 6-month lookback · billing only, not ranked</div></div>
   </div>
 
   <!-- TAIL LOOKUP -->
@@ -281,8 +281,12 @@ function renderAll() {
     'Updated ' + gen.toLocaleString('en-US', {month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/New_York'});
 
   const never = planes.filter(p => !p.lastAPU);
-  const done  = DATA.debriefs.filter(d => d.APU === 1).length;
-  const cxl   = DATA.debriefs.filter(d => d.APU === 0.5).length;
+  // Topline wash counts are MONTHLY AVERAGES over a 6-month lookback
+  // (Sam, 2026-12-16), not all-time totals.
+  const cutoff = new Date(); cutoff.setMonth(cutoff.getMonth() - 6);
+  const recent = DATA.debriefs.filter(d => new Date(d.date + 'T12:00:00') >= cutoff);
+  const done   = Math.round(recent.filter(d => d.APU === 1).length / 6);
+  const cxl    = Math.round(recent.filter(d => d.APU === 0.5).length / 6);
 
   document.getElementById('stat-total').textContent = planes.length;
   document.getElementById('stat-never').textContent = never.length;

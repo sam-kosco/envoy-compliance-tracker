@@ -12,7 +12,8 @@ on:
       - "Crosswinds Compliance Data Refresh"
       - "Envoy Compliance Data Refresh"
       - "GoJet Compliance Data Refresh"
-      - "JetBlue APU Wash Data Refresh"
+      # JetBlue deliberately absent: its public URL is the platform's
+      # /t/jetblue proxy, not the legacy mirror (Sam, 2026-12-16).
       - "Manage Envoy Fleet"
       - "Manage PSA Fleet"
       - "Mesa Compliance Data Refresh"

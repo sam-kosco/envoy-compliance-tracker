@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T04:57:30.554038+00:00",
+  "generated": "2026-12-17T05:57:59.530428+00:00",
   "planes": [
     {
       "tail": "N2199J",
@@ -1514,20 +1514,6 @@
       "rank": 108
     },
     {
-      "tail": "N579JB",
-      "msn": "2132",
-      "type": "Airbus A320",
-      "lastAPU": "2026-09-17",
-      "lastLG": null,
-      "lastBELLY": "2026-09-17",
-      "daysSinceAPU": 91,
-      "apuCount": 5,
-      "lastService": "2026-09-17",
-      "lastLocation": "MCO",
-      "lastTech": "John Bedard",
-      "rank": 109
-    },
-    {
       "tail": "N715JB",
       "msn": "3554",
       "type": "Airbus A320",
@@ -1539,6 +1525,20 @@
       "lastService": "2026-09-17",
       "lastLocation": "JFK",
       "lastTech": "Alex Martinez",
+      "rank": 109
+    },
+    {
+      "tail": "N579JB",
+      "msn": "2132",
+      "type": "Airbus A320",
+      "lastAPU": "2026-09-17",
+      "lastLG": null,
+      "lastBELLY": "2026-12-16",
+      "daysSinceAPU": 91,
+      "apuCount": 5,
+      "lastService": "2026-12-16",
+      "lastLocation": "MCO",
+      "lastTech": "Jason Salinas",
       "rank": 110
     },
     {
@@ -3266,6 +3266,16 @@
       "APU": 1,
       "LG": 0,
       "BELLY": 0
+    },
+    {
+      "tail": "N579JB",
+      "date": "2026-12-16",
+      "name": "Jason Salinas",
+      "location": "MCO",
+      "type": "Airbus A320",
+      "APU": 0,
+      "LG": 0,
+      "BELLY": 1
     },
     {
       "tail": "N794JB",

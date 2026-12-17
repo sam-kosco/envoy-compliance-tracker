@@ -39,6 +39,7 @@ replaces old links.
 | Republic (ex-Mesa) | Republic Airways | `/mesa.html` | `mesa.html` |
 | GoJet | GoJet Airlines | `/gojet.html` | `gojet.html` |
 | Crosswinds | Crosswinds Flight School | `/crosswinds.html` | `crosswinds.html` |
+| JetBlue | JetBlue Airways | `/jetblue.html` | `jetblue.html` |
 
 > **Republic bought Mesa** (display rename 2026-10-19/11-02): every
 > user-visible label says Republic (page brand, work-order title and
@@ -64,11 +65,13 @@ envoy-compliance-tracker/
 ├── mesa.html                     # Mesa compliance dashboard (incl. Work Order tab)
 ├── gojet.html                    # GoJet compliance dashboard (incl. Work Order tab)
 ├── crosswinds.html               # Crosswinds compliance dashboard
+├── jetblue.html                  # JetBlue APU wash priority dashboard (no compliance windows)
 ├── data.json                     # Envoy compliance data (auto-generated)
 ├── psa_data.json                 # PSA compliance data (auto-generated)
 ├── mesa_data.json                # Mesa compliance data (auto-generated)
 ├── gojet_data.json               # GoJet compliance data (auto-generated)
 ├── crosswinds_data.json          # Crosswinds compliance data (auto-generated)
+├── jetblue_data.json             # JetBlue APU wash data (auto-generated)
 ├── fleet_action_result.json      # Last result from manage_fleet.yml (auto-generated)
 ├── envoy_fleet_action_result.json# Last result from manage_envoy_fleet.yml (auto-generated)
 ├── envoy_generate_data.py        # Envoy data relay script
@@ -77,6 +80,7 @@ envoy-compliance-tracker/
 ├── mesa_generate_data.py         # Mesa data relay script
 ├── gojet_generate_data.py        # GoJet data relay script
 ├── crosswinds_generate_data.py   # Crosswinds data relay script
+├── jetblue_generate_data.py      # JetBlue APU wash data relay script
 └── .github/
     └── workflows/
         ├── data_refresh.yml          # Envoy hourly cron
@@ -85,6 +89,7 @@ envoy-compliance-tracker/
         ├── mesa_data_refresh.yml     # Mesa hourly cron
         ├── gojet_data_refresh.yml    # GoJet hourly cron
         ├── crosswinds_refresh.yml    # Crosswinds — triggered by Power Automate webhook
+        ├── jetblue_data_refresh.yml  # JetBlue hourly (dispatcher :57)
         ├── manage_fleet.yml          # PSA tail add/remove — platform-dispatched
         └── manage_envoy_fleet.yml    # Envoy tail add/remove — platform-dispatched
 ```
@@ -131,6 +136,25 @@ envoy-compliance-tracker/
 
 **Excel table name:** `Crosswind_Debriefs` (no S)  
 **Excel columns:** Date | Name | Location | Tail | Audit ID | Template ID | Report Link
+
+### JetBlue (`jetblue.html`, added 2026-12-16)
+**NO compliance windows** (Sam): no "overdue"/"due soon" — just a PRIORITY
+list, ranked by time since the last **completed APU wash** (never-washed
+tails rank above everything). Source: `Power Flows/Debriefs/APU Wash.xlsx` —
+Sheet1 is the tail roster (columns found by header: `Reg #`, `MSN`; its
+hand-kept Priority / LAST DATE SERVICED / LOCATION columns are stale and
+deliberately ignored), Sheet2 is the debriefs (headers carry stray spaces,
+e.g. `Location ` — found by stripped header). Service cells are numeric:
+**1 = completed, 0 = not performed, 0.5 = scheduled & CANCELLED** — 0.5 is
+billing information only: shown in the service history as a "Cancelled"
+chip, never counted for ranking or last-done dates. Tracked in history:
+APU Wash, Landing Gear Bay Wash, Partial Belly Wash (JSON keys `APU` /
+`LG` / `BELLY`), with location per visit. Locations: MCO, JFK, FLL.
+`jetblue_generate_data.py` (supports `JETBLUE_LOCAL_XLSX=<path>` for local
+runs) → `jetblue_data.json`, refreshed hourly by `jetblue_data_refresh.yml`
+(dispatcher :57, Monitoring/schedules.json). **No Work Order tab and no
+tail management workflow yet** (Sam, 2026-12-16 — add tails by editing
+Sheet1's `Reg #` column; an admin story comes later).
 
 ---
 
@@ -249,6 +273,11 @@ The SharePoint Drive ID used by the compliance refresh scripts:
 - **Trigger:** Hourly cron + manual dispatch
 - **Script:** `gojet_generate_data.py`
 - **Output:** commits `gojet_data.json`
+
+### `jetblue_data_refresh.yml` — JetBlue
+- **Trigger:** `workflow_dispatch` only — the platform dispatcher fires it hourly at :57 (Monitoring/schedules.json)
+- **Script:** `jetblue_generate_data.py` (skips the run when `check_source_modified.py` sees no new save of APU Wash.xlsx)
+- **Output:** commits `jetblue_data.json`
 
 ### `crosswinds_refresh.yml` — Crosswinds
 - **Trigger:** `workflow_dispatch` only (called by Power Automate via GitHub API)
@@ -470,6 +499,7 @@ The script no longer writes to Excel — Power Automate handles all writes using
 | Remove tail from PSA fleet | As needed | Foxtrot Platform → Fleets → PSA → Admin — strips all lists + sets Status=Disabled (fully reverses add) |
 | Re-activate a disabled PSA tail | As needed | Set Status back to Active on the Tail List sheet (do NOT re-add via Admin tab — see "Remove Tail") |
 | Add tail to Crosswinds fleet | As needed | Add to the Crosswinds Tail Numbers global response set in SafetyCulture AND the `TAILS` list in `crosswinds_generate_data.py` |
+| Add tail to JetBlue fleet | As needed | Add the Reg # (+ MSN) to Sheet1 of `APU Wash.xlsx` — no admin workflow yet |
 | Pause a refresh | As needed | Comment out the `cron:` line in the relevant workflow YAML |
 | Change PSA daily report recipients | As needed | Edit `EMAIL_LIST` at the top of `psa_daily_report.py` |
 | Excel file moved on SharePoint | If relocated | Update `FILE_PATH` constant in the relevant Python script |

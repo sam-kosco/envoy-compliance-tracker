@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:07:47.117335+00:00",
+  "generated": "2026-12-18T07:08:26.365992+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -861,12 +861,12 @@
     },
     {
       "tail": "N278NN",
-      "lastService": "2026-12-12",
+      "lastService": "2026-12-17",
       "lastED1": "2026-12-09",
       "lastED2": "2026-11-17",
-      "lastIHC": "2026-12-12",
-      "lastLocation": "CVG",
-      "lastTech": "Precious Roberson",
+      "lastIHC": "2026-12-17",
+      "lastLocation": "CMH",
+      "lastTech": "Darian Eiland",
       "ED1": 21,
       "ED2": 29
     },
@@ -2104,12 +2104,12 @@
     },
     {
       "tail": "N792JB",
-      "lastService": "2026-12-16",
+      "lastService": "2026-12-17",
       "lastED1": "2026-11-15",
       "lastED2": "2026-11-15",
-      "lastIHC": "2026-12-16",
+      "lastIHC": "2026-12-17",
       "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
+      "lastTech": "Aunyae Morrison",
       "ED1": -3,
       "ED2": 27
     },
@@ -2229,6 +2229,15 @@
       "ED2": 0
     },
     {
+      "tail": "N278NN",
+      "date": "2026-12-17",
+      "name": "Darian Eiland",
+      "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N321JS",
       "date": "2026-12-17",
       "name": "Aunyae Morrison",
@@ -2239,6 +2248,15 @@
     },
     {
       "tail": "N362AU",
+      "date": "2026-12-17",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N792JB",
       "date": "2026-12-17",
       "name": "Aunyae Morrison",
       "location": "DFW",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T06:37:23.167713+00:00",
+  "generated": "2026-12-20T08:38:14.254865+00:00",
   "cycles": {
     "ED1": 60,
     "ED2": 60,
@@ -148,14 +148,14 @@
     },
     {
       "tail": "516",
-      "lastService": "2026-12-03",
+      "lastService": "2026-12-19",
       "lastED1": "2026-09-30",
       "lastED2": "2026-09-30",
       "lastCE": "2026-11-03",
       "lastIHC": "2026-12-03",
-      "lastRON": "2026-11-19",
+      "lastRON": "2026-12-19",
       "lastLocation": "STL",
-      "lastTech": "Tiffany Hudson",
+      "lastTech": "Ursula Moffitt",
       "ED1": -21,
       "ED2": -21,
       "CE": 13
@@ -554,11 +554,11 @@
     },
     {
       "tail": "553",
-      "lastService": "2026-12-07",
+      "lastService": "2026-12-19",
       "lastED1": "2026-11-14",
       "lastED2": "2026-11-14",
       "lastCE": "2026-11-06",
-      "lastIHC": "2026-11-14",
+      "lastIHC": "2026-12-19",
       "lastRON": "2026-12-07",
       "lastLocation": "STL",
       "lastTech": "Ursula Moffitt",
@@ -902,6 +902,28 @@
       "CE": 0,
       "IHC": 0,
       "RON": 1
+    },
+    {
+      "tail": "516",
+      "date": "2026-12-19",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 0,
+      "RON": 1
+    },
+    {
+      "tail": "553",
+      "date": "2026-12-19",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 1,
+      "RON": 0
     },
     {
       "tail": "521",

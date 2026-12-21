@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:27:36.680706+00:00",
+  "generated": "2026-12-21T08:28:18.711462+00:00",
   "cycles": {
     "IHC": 45,
     "ED": 30,
@@ -295,21 +295,21 @@
     },
     {
       "tail": "N85358",
-      "lastService": "2026-12-10",
-      "lastIHC": "2026-11-03",
+      "lastService": "2026-12-20",
+      "lastIHC": "2026-12-20",
       "lastED": "2026-12-10",
       "lastDSC": "2026-12-10",
-      "lastFD": "2026-12-10",
+      "lastFD": "2026-12-20",
       "lastCE": "2026-12-10",
       "lastRON": "2026-12-10",
-      "lastEC": "2026-12-10",
-      "lastESS": "2026-12-10",
-      "lastTech": "David Blatt",
+      "lastEC": "2026-12-20",
+      "lastESS": "2026-12-20",
+      "lastTech": "Kamerin Holmes",
       "lastLocation": "IAH",
-      "IHC": -3,
+      "IHC": 44,
       "ED": 19,
       "DSC": 19,
-      "FD": 19,
+      "FD": 29,
       "CE": 19
     },
     {
@@ -1245,6 +1245,20 @@
       "FD": 1,
       "CE": 0,
       "RON": 1,
+      "EC": 1,
+      "ESS": 1
+    },
+    {
+      "tail": "N85358",
+      "date": "2026-12-20",
+      "name": "Kamerin Holmes",
+      "location": "IAH",
+      "IHC": 1,
+      "ED": 0,
+      "DSC": 0,
+      "FD": 1,
+      "CE": 0,
+      "RON": 0,
       "EC": 1,
       "ESS": 1
     },

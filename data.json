@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T09:08:21.020555+00:00",
+  "generated": "2026-12-21T10:07:43.342115+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -245,13 +245,13 @@
     },
     {
       "tail": "N222NS",
-      "lastService": "2026-12-16",
-      "lastED1": "2026-11-25",
+      "lastService": "2026-12-20",
+      "lastED1": "2026-12-20",
       "lastED2": "2026-12-16",
-      "lastIHC": "2026-12-16",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
-      "ED1": 4,
+      "lastIHC": "2026-12-20",
+      "lastLocation": "SGF",
+      "lastTech": "Jeffrey Crookshanks",
+      "ED1": 29,
       "ED2": 55
     },
     {
@@ -421,12 +421,12 @@
     },
     {
       "tail": "N238NN",
-      "lastService": "2026-12-19",
+      "lastService": "2026-12-20",
       "lastED1": "2026-12-18",
       "lastED2": "2026-12-08",
-      "lastIHC": "2026-12-19",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-20",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 27,
       "ED2": 47
     },
@@ -465,13 +465,13 @@
     },
     {
       "tail": "N242NN",
-      "lastService": "2026-12-18",
-      "lastED1": "2026-11-23",
+      "lastService": "2026-12-20",
+      "lastED1": "2026-12-20",
       "lastED2": "2026-11-16",
-      "lastIHC": "2026-12-18",
-      "lastLocation": "CVG",
-      "lastTech": "Precious Valadez-Roberson",
-      "ED1": 2,
+      "lastIHC": "2026-12-20",
+      "lastLocation": "SGF",
+      "lastTech": "Jeffrey Crookshanks",
+      "ED1": 29,
       "ED2": 25
     },
     {
@@ -641,10 +641,10 @@
     },
     {
       "tail": "N258NN",
-      "lastService": "2026-12-18",
+      "lastService": "2026-12-20",
       "lastED1": "2026-12-06",
       "lastED2": "2026-11-14",
-      "lastIHC": "2026-12-18",
+      "lastIHC": "2026-12-20",
       "lastLocation": "SGF",
       "lastTech": "Jeffrey Crookshanks",
       "ED1": 15,
@@ -872,12 +872,12 @@
     },
     {
       "tail": "N279MQ",
-      "lastService": "2026-12-09",
+      "lastService": "2026-12-20",
       "lastED1": "2026-11-24",
       "lastED2": "2026-10-24",
-      "lastIHC": "2026-12-09",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
+      "lastIHC": "2026-12-20",
+      "lastLocation": "SGF",
+      "lastTech": "Jeffrey Crookshanks",
       "ED1": 3,
       "ED2": 2
     },
@@ -1136,10 +1136,10 @@
     },
     {
       "tail": "N308LD",
-      "lastService": "2026-12-17",
+      "lastService": "2026-12-20",
       "lastED1": "2026-12-10",
       "lastED2": "2026-11-09",
-      "lastIHC": "2026-12-17",
+      "lastIHC": "2026-12-20",
       "lastLocation": "SGF",
       "lastTech": "Jeffrey Crookshanks",
       "ED1": 19,
@@ -1334,12 +1334,12 @@
     },
     {
       "tail": "N326CJ",
-      "lastService": "2026-12-17",
+      "lastService": "2026-12-20",
       "lastED1": "2026-12-02",
       "lastED2": "2026-11-04",
-      "lastIHC": "2026-12-17",
+      "lastIHC": "2026-12-20",
       "lastLocation": "CVG",
-      "lastTech": "Sellers Davis",
+      "lastTech": "Dvion Davis",
       "ED1": 11,
       "ED2": 13
     },
@@ -1708,13 +1708,13 @@
     },
     {
       "tail": "N744DB",
-      "lastService": "2026-12-11",
-      "lastED1": "2026-11-26",
+      "lastService": "2026-12-20",
+      "lastED1": "2026-12-20",
       "lastED2": "2026-10-22",
-      "lastIHC": "2026-12-11",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
-      "ED1": 5,
+      "lastIHC": "2026-12-20",
+      "lastLocation": "SGF",
+      "lastTech": "Jeffrey Crookshanks",
+      "ED1": 29,
       "ED2": 0
     },
     {
@@ -2445,6 +2445,69 @@
       "ED2": 0
     },
     {
+      "tail": "N326CJ",
+      "date": "2026-12-20",
+      "name": "Dvion Davis",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N258NN",
+      "date": "2026-12-20",
+      "name": "Jeffrey Crookshanks",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N744DB",
+      "date": "2026-12-20",
+      "name": "Jeffrey Crookshanks",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N222NS",
+      "date": "2026-12-20",
+      "name": "Jeffrey Crookshanks",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N242NN",
+      "date": "2026-12-20",
+      "name": "Jeffrey Crookshanks",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N308LD",
+      "date": "2026-12-20",
+      "name": "Jeffrey Crookshanks",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N279MQ",
+      "date": "2026-12-20",
+      "name": "Jeffrey Crookshanks",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N763CC",
       "date": "2026-12-20",
       "name": "Aunyae Morrison",
@@ -2500,6 +2563,15 @@
     },
     {
       "tail": "N224NN",
+      "date": "2026-12-20",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N238NN",
       "date": "2026-12-20",
       "name": "Aunyae Morrison",
       "location": "DFW",

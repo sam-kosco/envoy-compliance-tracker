@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T07:07:33.145938+00:00",
+  "generated": "2026-12-21T08:07:55.227611+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -223,12 +223,12 @@
     },
     {
       "tail": "N220NN",
-      "lastService": "2026-12-19",
+      "lastService": "2026-12-20",
       "lastED1": "2026-12-15",
       "lastED2": "2026-12-15",
-      "lastIHC": "2026-12-19",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-20",
+      "lastLocation": "CVG",
+      "lastTech": "Dvion Davis",
       "ED1": 24,
       "ED2": 54
     },
@@ -256,12 +256,12 @@
     },
     {
       "tail": "N223NN",
-      "lastService": "2026-12-16",
+      "lastService": "2026-12-20",
       "lastED1": "2026-11-24",
       "lastED2": "2026-11-24",
-      "lastIHC": "2026-12-16",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-20",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 3,
       "ED2": 33
     },
@@ -652,12 +652,12 @@
     },
     {
       "tail": "N259NN",
-      "lastService": "2026-12-16",
+      "lastService": "2026-12-20",
       "lastED1": "2026-11-03",
       "lastED2": "2026-10-13",
-      "lastIHC": "2026-12-16",
+      "lastIHC": "2026-12-20",
       "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
+      "lastTech": "Aunyae Morrison",
       "ED1": -18,
       "ED2": -9
     },
@@ -1169,12 +1169,12 @@
     },
     {
       "tail": "N311VE",
-      "lastService": "2026-12-18",
+      "lastService": "2026-12-20",
       "lastED1": "2026-12-18",
       "lastED2": "2026-11-20",
-      "lastIHC": "2026-12-18",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-20",
+      "lastLocation": "CVG",
+      "lastTech": "Dvion Davis",
       "ED1": 27,
       "ED2": 29
     },
@@ -1477,12 +1477,12 @@
     },
     {
       "tail": "N338AS",
-      "lastService": "2026-12-16",
+      "lastService": "2026-12-20",
       "lastED1": "2026-12-02",
       "lastED2": "2026-10-29",
-      "lastIHC": "2026-12-16",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-20",
+      "lastLocation": "CVG",
+      "lastTech": "Dvion Davis",
       "ED1": 11,
       "ED2": 7
     },
@@ -1719,13 +1719,13 @@
     },
     {
       "tail": "N745JB",
-      "lastService": "2026-12-18",
-      "lastED1": "2026-11-25",
+      "lastService": "2026-12-20",
+      "lastED1": "2026-12-20",
       "lastED2": "2026-11-29",
-      "lastIHC": "2026-12-18",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
-      "ED1": 4,
+      "lastIHC": "2026-12-20",
+      "lastLocation": "CVG",
+      "lastTech": "Dvion Davis",
+      "ED1": 29,
       "ED2": 38
     },
     {
@@ -2238,6 +2238,42 @@
       "ED2": 0
     },
     {
+      "tail": "N220NN",
+      "date": "2026-12-20",
+      "name": "Dvion Davis",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N311VE",
+      "date": "2026-12-20",
+      "name": "Dvion Davis",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N338AS",
+      "date": "2026-12-20",
+      "name": "Dvion Davis",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N745JB",
+      "date": "2026-12-20",
+      "name": "Dvion Davis",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
       "tail": "N763CC",
       "date": "2026-12-20",
       "name": "Aunyae Morrison",
@@ -2266,6 +2302,24 @@
     },
     {
       "tail": "N792JB",
+      "date": "2026-12-20",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N223NN",
+      "date": "2026-12-20",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N259NN",
       "date": "2026-12-20",
       "name": "Aunyae Morrison",
       "location": "DFW",

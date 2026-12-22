@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T05:17:46.323495+00:00",
+  "generated": "2026-12-22T06:18:02.565757+00:00",
   "planes": [
     {
       "tail": "N500AE",
@@ -3171,20 +3171,20 @@
     },
     {
       "tail": "N719PS",
-      "lastService": "2026-12-20",
-      "lastCC": "2026-12-20",
+      "lastService": "2026-12-21",
+      "lastCC": "2026-12-21",
       "lastDSC": "2026-12-07",
       "lastCE": "2026-11-06",
       "lastED1": "2026-11-06",
       "lastED2": "2026-11-06",
       "lastLav": "2026-10-24",
-      "lastIC": "2026-12-20",
-      "lastEC": "2026-12-20",
+      "lastIC": "2026-12-21",
+      "lastEC": "2026-12-21",
       "lastED3": "2025-11-06",
       "lastED4": "2025-11-06",
-      "lastLocation": "GSP",
-      "lastTech": "Brittany Eckelberry",
-      "CC": 28,
+      "lastLocation": "CAK",
+      "lastTech": "Mollie  Mack",
+      "CC": 29,
       "DSC": 15,
       "CE": -16,
       "ED1": -16,
@@ -3391,6 +3391,23 @@
     }
   ],
   "debriefs": [
+    {
+      "tail": "N719PS",
+      "date": "2026-12-21",
+      "name": "Mollie  Mack",
+      "location": "CAK",
+      "IC": 1,
+      "EC": 1,
+      "CC": 1,
+      "DSC": 0,
+      "CE": 0,
+      "ED1": 0,
+      "ED2": 0,
+      "ED3": 0,
+      "ED4": 0,
+      "Lav": 0,
+      "audits": []
+    },
     {
       "tail": "N581NN",
       "date": "2026-12-20",

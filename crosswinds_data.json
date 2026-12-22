@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T22:01:35.101531+00:00",
+  "generated": "2026-12-22T23:02:00.940562+00:00",
   "planes": [
     {
       "tail": "N351DC",
@@ -417,13 +417,20 @@
     },
     {
       "tail": "N705Q",
-      "status": "soon",
-      "count7d": 1,
-      "daysSinceLast": 5,
-      "lastClean": "2026-12-17",
+      "status": "compliant",
+      "count7d": 2,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-22",
       "lastLocation": "KPTK",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_6c56183b819540cca9b703f3d2499beb",
+          "date": "2026-12-22",
+          "location": "KPTK",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/1a5aaedfc4b8b7af8df50acd8fb0d6a3ad8cde424ddcfcd546c032e3c1587d8b"
+        },
         {
           "audit_id": "audit_1b85db89c70941c49e33a44c898abc2b",
           "date": "2026-12-17",
@@ -451,13 +458,6 @@
           "location": "KPTK",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/0dac071ca43b46b0bc61c93c38645fd2178eb069c293e73c45cbfffd05bf6168"
-        },
-        {
-          "audit_id": "audit_c67a88e9ceab4969837c4cf681fc4bee",
-          "date": "2026-12-03",
-          "location": "KPTK",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/17cca270f35320bfa30bed78d515b26d2a48a10ab91b668ac8f8ae502a7cee25"
         }
       ]
     },

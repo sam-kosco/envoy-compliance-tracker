@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T06:07:41.220060+00:00",
+  "generated": "2026-12-24T07:08:05.098801+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -487,12 +487,12 @@
     },
     {
       "tail": "N244NN",
-      "lastService": "2026-12-19",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-19",
       "lastED2": "2026-11-16",
-      "lastIHC": "2026-12-19",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-23",
+      "lastLocation": "CVG",
+      "lastTech": "Precious Valadez-Roberson",
       "ED1": 25,
       "ED2": 22
     },
@@ -1114,24 +1114,24 @@
     },
     {
       "tail": "N306DD",
-      "lastService": "2026-12-19",
-      "lastED1": "2026-11-25",
+      "lastService": "2026-12-23",
+      "lastED1": "2026-12-23",
       "lastED2": "2026-10-27",
-      "lastIHC": "2026-12-19",
+      "lastIHC": "2026-12-23",
       "lastLocation": "CVG",
-      "lastTech": "Bayleah Vogel",
-      "ED1": 1,
+      "lastTech": "Precious Valadez-Roberson",
+      "ED1": 29,
       "ED2": 2
     },
     {
       "tail": "N307LH",
-      "lastService": "2026-12-18",
-      "lastED1": "2026-11-22",
+      "lastService": "2026-12-23",
+      "lastED1": "2026-12-23",
       "lastED2": "2026-11-22",
-      "lastIHC": "2026-12-18",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
-      "ED1": -2,
+      "lastIHC": "2026-12-23",
+      "lastLocation": "CVG",
+      "lastTech": "Precious Valadez-Roberson",
+      "ED1": 29,
       "ED2": 28
     },
     {
@@ -1829,12 +1829,12 @@
     },
     {
       "tail": "N764JD",
-      "lastService": "2026-12-19",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-11",
       "lastED2": "2026-11-07",
-      "lastIHC": "2026-12-19",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-23",
+      "lastLocation": "CVG",
+      "lastTech": "Precious Valadez-Roberson",
       "ED1": 17,
       "ED2": 13
     },
@@ -2115,10 +2115,10 @@
     },
     {
       "tail": "N794JH",
-      "lastService": "2026-12-19",
+      "lastService": "2026-12-23",
       "lastED1": "2026-10-24",
       "lastED2": "2026-09-16",
-      "lastIHC": "2026-12-19",
+      "lastIHC": "2026-12-23",
       "lastLocation": "DFW",
       "lastTech": "Aunyae Morrison",
       "ED1": -31,
@@ -2193,6 +2193,42 @@
   ],
   "debriefs": [
     {
+      "tail": "N764JD",
+      "date": "2026-12-23",
+      "name": "Precious Valadez-Roberson",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N244NN",
+      "date": "2026-12-23",
+      "name": "Precious Valadez-Roberson",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N307LH",
+      "date": "2026-12-23",
+      "name": "Precious Valadez-Roberson",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N306DD",
+      "date": "2026-12-23",
+      "name": "Precious Valadez-Roberson",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
       "tail": "N272NN",
       "date": "2026-12-23",
       "name": "Aunyae Morrison",
@@ -2203,6 +2239,15 @@
     },
     {
       "tail": "N768RD",
+      "date": "2026-12-23",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N794JH",
       "date": "2026-12-23",
       "name": "Aunyae Morrison",
       "location": "DFW",

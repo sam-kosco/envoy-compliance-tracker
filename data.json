@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T08:08:23.789185+00:00",
+  "generated": "2026-12-24T09:07:52.525466+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -25,12 +25,12 @@
     },
     {
       "tail": "N202NN",
-      "lastService": "2026-12-21",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-21",
       "lastED2": "2026-12-21",
-      "lastIHC": "2026-12-21",
+      "lastIHC": "2026-12-23",
       "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastTech": "Shaun Neil",
       "ED1": 27,
       "ED2": 57
     },
@@ -58,12 +58,12 @@
     },
     {
       "tail": "N205NN",
-      "lastService": "2026-12-21",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-04",
       "lastED2": "2026-11-21",
-      "lastIHC": "2026-12-21",
-      "lastLocation": "SGF",
-      "lastTech": "steven wilson",
+      "lastIHC": "2026-12-23",
+      "lastLocation": "XNA",
+      "lastTech": "Shaun Neil",
       "ED1": 10,
       "ED2": 27
     },
@@ -102,12 +102,12 @@
     },
     {
       "tail": "N209NN",
-      "lastService": "2026-12-17",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-17",
       "lastED2": "2026-12-17",
-      "lastIHC": "2026-12-17",
+      "lastIHC": "2026-12-23",
       "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastTech": "Shaun Neil",
       "ED1": 23,
       "ED2": 53
     },
@@ -311,12 +311,12 @@
     },
     {
       "tail": "N228NN",
-      "lastService": "2026-12-20",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-14",
       "lastED2": "2026-11-15",
-      "lastIHC": "2026-12-20",
-      "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
+      "lastIHC": "2026-12-23",
+      "lastLocation": "XNA",
+      "lastTech": "Shaun Neil",
       "ED1": 20,
       "ED2": 21
     },
@@ -377,12 +377,12 @@
     },
     {
       "tail": "N234JW",
-      "lastService": "2026-12-18",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-18",
       "lastED2": "2026-11-10",
-      "lastIHC": "2026-12-18",
-      "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
+      "lastIHC": "2026-12-23",
+      "lastLocation": "XNA",
+      "lastTech": "Shaun Neil",
       "ED1": 24,
       "ED2": 16
     },
@@ -399,12 +399,12 @@
     },
     {
       "tail": "N236NN",
-      "lastService": "2026-12-21",
+      "lastService": "2026-12-23",
       "lastED1": "2026-12-15",
       "lastED2": "2026-11-21",
-      "lastIHC": "2026-12-21",
+      "lastIHC": "2026-12-23",
       "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastTech": "Shaun Neil",
       "ED1": 21,
       "ED2": 27
     },
@@ -1598,14 +1598,14 @@
     },
     {
       "tail": "N350CD",
-      "lastService": "2026-12-19",
-      "lastED1": "2026-11-25",
-      "lastED2": "2026-10-21",
-      "lastIHC": "2026-12-19",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
-      "ED1": 1,
-      "ED2": -4
+      "lastService": "2026-12-23",
+      "lastED1": "2026-12-23",
+      "lastED2": "2026-12-23",
+      "lastIHC": "2026-12-23",
+      "lastLocation": "XNA",
+      "lastTech": "Shaun Neil",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N351SC",
@@ -2314,6 +2314,69 @@
       "date": "2026-12-23",
       "name": "Tanaija Price",
       "location": "CMH",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N228NN",
+      "date": "2026-12-23",
+      "name": "Shaun Neil",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N234JW",
+      "date": "2026-12-23",
+      "name": "Shaun Neil",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N350CD",
+      "date": "2026-12-23",
+      "name": "Shaun Neil",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N205NN",
+      "date": "2026-12-23",
+      "name": "Shaun Neil",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N236NN",
+      "date": "2026-12-23",
+      "name": "Shaun Neil",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N209NN",
+      "date": "2026-12-23",
+      "name": "Shaun Neil",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N202NN",
+      "date": "2026-12-23",
+      "name": "Shaun Neil",
+      "location": "XNA",
       "IHC": 1,
       "ED1": 0,
       "ED2": 0

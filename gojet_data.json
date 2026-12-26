@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T07:37:47.043821+00:00",
+  "generated": "2026-12-26T08:38:03.785717+00:00",
   "cycles": {
     "ED1": 60,
     "ED2": 60,
@@ -106,11 +106,11 @@
     },
     {
       "tail": "509",
-      "lastService": "2026-12-19",
+      "lastService": "2026-12-25",
       "lastED1": "2026-10-21",
       "lastED2": "2026-10-21",
       "lastCE": "2026-11-18",
-      "lastIHC": "2026-11-24",
+      "lastIHC": "2026-12-25",
       "lastRON": "2026-12-19",
       "lastLocation": "STL",
       "lastTech": "Ursula Moffitt",
@@ -880,6 +880,17 @@
       "CE": 0,
       "IHC": 0,
       "RON": 1
+    },
+    {
+      "tail": "509",
+      "date": "2026-12-25",
+      "name": "Ursula Moffitt",
+      "location": "STL",
+      "ED1": 0,
+      "ED2": 0,
+      "CE": 0,
+      "IHC": 1,
+      "RON": 0
     },
     {
       "tail": "554",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T10:07:35.774599+00:00",
+  "generated": "2026-12-27T11:07:56.100887+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -36,14 +36,14 @@
     },
     {
       "tail": "N203NN",
-      "lastService": "2026-12-15",
+      "lastService": "2026-12-26",
       "lastED1": "2026-12-14",
-      "lastED2": "2026-10-25",
-      "lastIHC": "2026-12-15",
+      "lastED2": "2026-12-26",
+      "lastIHC": "2026-12-26",
       "lastLocation": "LIT",
-      "lastTech": "Damian Utley",
+      "lastTech": "Erica Griffin",
       "ED1": 17,
-      "ED2": -3
+      "ED2": 59
     },
     {
       "tail": "N204NN",
@@ -91,12 +91,12 @@
     },
     {
       "tail": "N208AN",
-      "lastService": "2026-12-17",
+      "lastService": "2026-12-26",
       "lastED1": "2026-12-03",
       "lastED2": "2026-10-29",
-      "lastIHC": "2026-12-17",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
+      "lastIHC": "2026-12-26",
+      "lastLocation": "CVG",
+      "lastTech": "Dvion Davis",
       "ED1": 6,
       "ED2": 1
     },
@@ -113,12 +113,12 @@
     },
     {
       "tail": "N210NN",
-      "lastService": "2026-12-25",
+      "lastService": "2026-12-26",
       "lastED1": "2026-12-13",
       "lastED2": "2026-11-28",
-      "lastIHC": "2026-12-25",
-      "lastLocation": "XNA",
-      "lastTech": "Ashley Burke",
+      "lastIHC": "2026-12-26",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 16,
       "ED2": 31
     },
@@ -300,12 +300,12 @@
     },
     {
       "tail": "N227NN",
-      "lastService": "2026-12-18",
+      "lastService": "2026-12-26",
       "lastED1": "2026-12-06",
       "lastED2": "2026-11-03",
-      "lastIHC": "2026-12-18",
-      "lastLocation": "SGF",
-      "lastTech": "Jeffrey Crookshanks",
+      "lastIHC": "2026-12-26",
+      "lastLocation": "LIT",
+      "lastTech": "Erica Griffin",
       "ED1": 9,
       "ED2": 6
     },
@@ -817,12 +817,12 @@
     },
     {
       "tail": "N274NN",
-      "lastService": "2026-12-25",
+      "lastService": "2026-12-26",
       "lastED1": "2026-12-01",
       "lastED2": "2026-12-09",
-      "lastIHC": "2026-12-25",
-      "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastIHC": "2026-12-26",
+      "lastLocation": "SGF",
+      "lastTech": "Erica Griffin",
       "ED1": 4,
       "ED2": 42
     },
@@ -927,14 +927,14 @@
     },
     {
       "tail": "N284JN",
-      "lastService": "2026-12-18",
-      "lastED1": "2026-11-05",
-      "lastED2": "2026-09-24",
-      "lastIHC": "2026-12-18",
-      "lastLocation": "CMH",
-      "lastTech": "Darian Eiland",
-      "ED1": -22,
-      "ED2": -34
+      "lastService": "2026-12-26",
+      "lastED1": "2026-12-26",
+      "lastED2": "2026-12-26",
+      "lastIHC": "2026-12-26",
+      "lastLocation": "XNA",
+      "lastTech": "Erica Griffin",
+      "ED1": 29,
+      "ED2": 59
     },
     {
       "tail": "N285NN",
@@ -1114,12 +1114,12 @@
     },
     {
       "tail": "N306DD",
-      "lastService": "2026-12-24",
+      "lastService": "2026-12-26",
       "lastED1": "2026-12-23",
       "lastED2": "2026-12-23",
-      "lastIHC": "2026-12-24",
+      "lastIHC": "2026-12-26",
       "lastLocation": "CVG",
-      "lastTech": "Precious Roberson",
+      "lastTech": "Dvion Davis",
       "ED1": 26,
       "ED2": 56
     },
@@ -1609,12 +1609,12 @@
     },
     {
       "tail": "N351SC",
-      "lastService": "2026-12-09",
+      "lastService": "2026-12-26",
       "lastED1": "2026-12-04",
       "lastED2": "2026-11-16",
-      "lastIHC": "2026-12-09",
-      "lastLocation": "XNA",
-      "lastTech": "David Awe",
+      "lastIHC": "2026-12-26",
+      "lastLocation": "SGF",
+      "lastTech": "Erica Griffin",
       "ED1": 7,
       "ED2": 19
     },
@@ -1741,12 +1741,12 @@
     },
     {
       "tail": "N748RR",
-      "lastService": "2026-11-29",
+      "lastService": "2026-12-26",
       "lastED1": "2026-11-23",
       "lastED2": "2026-11-23",
       "lastIHC": "2026-11-29",
       "lastLocation": "DFW",
-      "lastTech": "Nadia Johnson",
+      "lastTech": "Aunyae Morrison",
       "ED1": -4,
       "ED2": 26
     },
@@ -2346,6 +2346,87 @@
       "ED2": 0
     },
     {
+      "tail": "N284JN",
+      "date": "2026-12-26",
+      "name": "Erica Griffin",
+      "location": "XNA",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 1
+    },
+    {
+      "tail": "N210NN",
+      "date": "2026-12-26",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N351SC",
+      "date": "2026-12-26",
+      "name": "Erica Griffin",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N203NN",
+      "date": "2026-12-26",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N227NN",
+      "date": "2026-12-26",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N203NN",
+      "date": "2026-12-26",
+      "name": "Erica Griffin",
+      "location": "LIT",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 1
+    },
+    {
+      "tail": "N274NN",
+      "date": "2026-12-26",
+      "name": "Erica Griffin",
+      "location": "SGF",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N208AN",
+      "date": "2026-12-26",
+      "name": "Dvion Davis",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N306DD",
+      "date": "2026-12-26",
+      "name": "Dvion Davis",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N216NN",
       "date": "2026-12-26",
       "name": "Aunyae Morrison",
@@ -2414,6 +2495,15 @@
       "name": "Aunyae Morrison",
       "location": "DFW",
       "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N748RR",
+      "date": "2026-12-26",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 0,
       "ED1": 0,
       "ED2": 0
     },

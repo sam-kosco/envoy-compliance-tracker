@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T21:01:46.834885+00:00",
+  "generated": "2026-12-27T22:01:35.121083+00:00",
   "planes": [
     {
       "tail": "N351DC",
@@ -1154,12 +1154,19 @@
     {
       "tail": "N625DC",
       "status": "compliant",
-      "count7d": 2,
-      "daysSinceLast": 4,
-      "lastClean": "2026-12-23",
+      "count7d": 3,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-27",
       "lastLocation": "KFNT",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_a36a588d2d5e48e289c73fd2e07fa80a",
+          "date": "2026-12-27",
+          "location": "KFNT",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/91a2904660278097799fbb7addc7b572c4cb4801614d4aad6b96d1a39d553fa2"
+        },
         {
           "audit_id": "audit_9bec415f986a4f2399eeef6d14e0a032",
           "date": "2026-12-23",
@@ -1187,25 +1194,25 @@
           "location": "KFNT",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/c057364e2028d726f71d64365f3679f1ec67a32429455c5a9f42f0dd198ab328"
-        },
-        {
-          "audit_id": "audit_651a1fff0deb41a6963c057e39c388cf",
-          "date": "2026-12-09",
-          "location": "KFNT",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/72e68d3878ea46329e37cda427cccdd63c82ae63bef2f17ffc572980f23f47d5"
         }
       ]
     },
     {
       "tail": "N627DC",
       "status": "compliant",
-      "count7d": 2,
-      "daysSinceLast": 4,
-      "lastClean": "2026-12-23",
+      "count7d": 3,
+      "daysSinceLast": 0,
+      "lastClean": "2026-12-27",
       "lastLocation": "KFNT",
       "lastTech": "Jakendell Brown",
       "recentInspections": [
+        {
+          "audit_id": "audit_6cd44243c32041f9b748968c104f1eef",
+          "date": "2026-12-27",
+          "location": "KFNT",
+          "tech": "Jakendell Brown",
+          "report_url": "https://app.safetyculture.com/report/public/audit/89ba2ab478576d7ef348a0c384afa6effc12a14dc68c48fb816ac83495a8ba38"
+        },
         {
           "audit_id": "audit_297aababa3be4c3f80dc9c1c326be8be",
           "date": "2026-12-23",
@@ -1233,13 +1240,6 @@
           "location": "KFNT",
           "tech": "Jakendell Brown",
           "report_url": "https://app.safetyculture.com/report/public/audit/064da02671e3ec2784875dcf6d372856b519c205c6482872bb314d653d669e04"
-        },
-        {
-          "audit_id": "audit_349211c31f754cfba629e51aee3668a7",
-          "date": "2026-12-09",
-          "location": "KFNT",
-          "tech": "Jakendell Brown",
-          "report_url": "https://app.safetyculture.com/report/public/audit/aec3efa9e7f87e598add1fdb5d00f5fb628ca1c2836948b10083c3aa1e81fcdf"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T07:07:45.370868+00:00",
+  "generated": "2026-12-28T08:07:59.876319+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -223,12 +223,12 @@
     },
     {
       "tail": "N220NN",
-      "lastService": "2026-12-24",
+      "lastService": "2026-12-27",
       "lastED1": "2026-12-15",
       "lastED2": "2026-12-15",
-      "lastIHC": "2026-12-24",
-      "lastLocation": "XNA",
-      "lastTech": "Shaun Neil",
+      "lastIHC": "2026-12-27",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 17,
       "ED2": 47
     },
@@ -718,12 +718,12 @@
     },
     {
       "tail": "N265NN",
-      "lastService": "2026-12-24",
+      "lastService": "2026-12-27",
       "lastED1": "2026-12-17",
       "lastED2": "2026-12-17",
-      "lastIHC": "2026-12-24",
-      "lastLocation": "XNA",
-      "lastTech": "Shaun Neil",
+      "lastIHC": "2026-12-27",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 19,
       "ED2": 49
     },
@@ -938,13 +938,13 @@
     },
     {
       "tail": "N285NN",
-      "lastService": "2026-12-24",
-      "lastED1": "2026-11-06",
+      "lastService": "2026-12-27",
+      "lastED1": "2026-12-27",
       "lastED2": "2026-10-07",
-      "lastIHC": "2026-12-24",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
-      "ED1": -22,
+      "lastIHC": "2026-12-27",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
+      "ED1": 29,
       "ED2": -22
     },
     {
@@ -1070,13 +1070,13 @@
     },
     {
       "tail": "N302RN",
-      "lastService": "2026-12-16",
-      "lastED1": "2026-11-24",
+      "lastService": "2026-12-27",
+      "lastED1": "2026-12-27",
       "lastED2": "2026-10-29",
-      "lastIHC": "2026-12-16",
+      "lastIHC": "2026-12-27",
       "lastLocation": "CVG",
-      "lastTech": "Sellers Davis",
-      "ED1": -4,
+      "lastTech": "Bayleah Vogel",
+      "ED1": 29,
       "ED2": 0
     },
     {
@@ -2192,6 +2192,42 @@
     }
   ],
   "debriefs": [
+    {
+      "tail": "N265NN",
+      "date": "2026-12-27",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N220NN",
+      "date": "2026-12-27",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N285NN",
+      "date": "2026-12-27",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
+    {
+      "tail": "N302RN",
+      "date": "2026-12-27",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 1,
+      "ED2": 0
+    },
     {
       "tail": "N761RW",
       "date": "2026-12-27",

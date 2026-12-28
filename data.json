@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T06:07:28.759413+00:00",
+  "generated": "2026-12-28T07:07:45.370868+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -1246,12 +1246,12 @@
     },
     {
       "tail": "N318JE",
-      "lastService": "2026-12-23",
+      "lastService": "2026-12-27",
       "lastED1": "2026-12-09",
       "lastED2": "2026-12-22",
-      "lastIHC": "2026-12-23",
-      "lastLocation": "SGF",
-      "lastTech": "steven wilson",
+      "lastIHC": "2026-12-27",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 11,
       "ED2": 54
     },
@@ -1796,12 +1796,12 @@
     },
     {
       "tail": "N761RW",
-      "lastService": "2026-12-14",
+      "lastService": "2026-12-27",
       "lastED1": "2026-12-14",
       "lastED2": "2026-12-14",
-      "lastIHC": "2026-12-14",
-      "lastLocation": "CMH",
-      "lastTech": "Tanaija Price",
+      "lastIHC": "2026-12-27",
+      "lastLocation": "DFW",
+      "lastTech": "Nadia Johnson",
       "ED1": 16,
       "ED2": 46
     },
@@ -2192,6 +2192,24 @@
     }
   ],
   "debriefs": [
+    {
+      "tail": "N761RW",
+      "date": "2026-12-27",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N318JE",
+      "date": "2026-12-27",
+      "name": "Nadia Johnson",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
     {
       "tail": "N771JV",
       "date": "2026-12-26",

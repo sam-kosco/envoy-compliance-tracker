@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T14:07:50.869865+00:00",
+  "generated": "2026-12-30T15:08:24.215701+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -817,12 +817,12 @@
     },
     {
       "tail": "N274NN",
-      "lastService": "2026-12-26",
+      "lastService": "2026-12-28",
       "lastED1": "2026-12-01",
       "lastED2": "2026-12-09",
-      "lastIHC": "2026-12-26",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-12-28",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 1,
       "ED2": 39
     },
@@ -1323,12 +1323,12 @@
     },
     {
       "tail": "N325DM",
-      "lastService": "2026-12-25",
+      "lastService": "2026-12-28",
       "lastED1": "2026-12-14",
       "lastED2": "2026-12-20",
-      "lastIHC": "2026-12-25",
-      "lastLocation": "LIT",
-      "lastTech": "Erica Griffin",
+      "lastIHC": "2026-12-28",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 14,
       "ED2": 50
     },
@@ -1983,10 +1983,10 @@
     },
     {
       "tail": "N782SM",
-      "lastService": "2026-12-24",
+      "lastService": "2026-12-28",
       "lastED1": "2026-10-21",
       "lastED2": "2026-10-21",
-      "lastIHC": "2026-12-24",
+      "lastIHC": "2026-12-28",
       "lastLocation": "DFW",
       "lastTech": "Aunyae Morrison",
       "ED1": -40,
@@ -2826,6 +2826,33 @@
       "tail": "N256NN",
       "date": "2026-12-28",
       "name": "Ahmed Assan",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N274NN",
+      "date": "2026-12-28",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N325DM",
+      "date": "2026-12-28",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N782SM",
+      "date": "2026-12-28",
+      "name": "Aunyae Morrison",
       "location": "DFW",
       "IHC": 1,
       "ED1": 0,

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T11:08:11.082023+00:00",
+  "generated": "2026-12-31T12:07:32.210270+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -707,12 +707,12 @@
     },
     {
       "tail": "N264NN",
-      "lastService": "2026-12-28",
+      "lastService": "2026-12-30",
       "lastED1": "2026-12-15",
       "lastED2": "2026-12-15",
       "lastIHC": "2026-12-28",
-      "lastLocation": "XNA",
-      "lastTech": "Shaun Neil",
+      "lastLocation": "DFW",
+      "lastTech": "Ahmed Assan",
       "ED1": 14,
       "ED2": 44
     },
@@ -916,12 +916,12 @@
     },
     {
       "tail": "N283NN",
-      "lastService": "2026-12-26",
+      "lastService": "2026-12-30",
       "lastED1": "2026-12-12",
       "lastED2": "2026-11-15",
-      "lastIHC": "2026-12-26",
+      "lastIHC": "2026-12-30",
       "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastTech": "Ahmed Assan",
       "ED1": 11,
       "ED2": 14
     },
@@ -2558,6 +2558,24 @@
       "name": "Ahmed Assan",
       "location": "DFW",
       "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N283NN",
+      "date": "2026-12-30",
+      "name": "Ahmed Assan",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N264NN",
+      "date": "2026-12-30",
+      "name": "Ahmed Assan",
+      "location": "DFW",
+      "IHC": 0,
       "ED1": 0,
       "ED2": 0
     },

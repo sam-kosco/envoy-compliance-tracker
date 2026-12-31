@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T06:57:29.278593+00:00",
+  "generated": "2026-12-31T07:57:49.052472+00:00",
   "planes": [
     {
       "tail": "N2199J",
@@ -74,15 +74,15 @@
     {
       "tail": "N519JB",
       "msn": "1398",
-      "type": "Airbus A320",
+      "type": "Airbus A321",
       "lastAPU": "2026-04-03",
       "lastLG": null,
       "lastBELLY": null,
       "daysSinceAPU": 272,
       "apuCount": 3,
-      "lastService": "2026-04-03",
-      "lastLocation": "MCO",
-      "lastTech": "John Bedard",
+      "lastService": "2026-12-31",
+      "lastLocation": "JFK",
+      "lastTech": "Alex Martinez",
       "rank": 6
     },
     {
@@ -486,7 +486,7 @@
       "lastBELLY": null,
       "daysSinceAPU": 175,
       "apuCount": 2,
-      "lastService": "2026-12-27",
+      "lastService": "2026-12-31",
       "lastLocation": "JFK",
       "lastTech": "Alex Martinez",
       "rank": 35
@@ -1682,20 +1682,6 @@
       "rank": 120
     },
     {
-      "tail": "N2029J",
-      "msn": "9054",
-      "type": "Airbus A321",
-      "lastAPU": "2026-10-02",
-      "lastLG": "2026-10-02",
-      "lastBELLY": "2026-10-02",
-      "daysSinceAPU": 90,
-      "apuCount": 8,
-      "lastService": "2026-10-02",
-      "lastLocation": "FLL",
-      "lastTech": "David Kistner",
-      "rank": 121
-    },
-    {
       "tail": "N987JT",
       "msn": "7855",
       "type": "Airbus A320",
@@ -1707,6 +1693,20 @@
       "lastService": "2026-10-02",
       "lastLocation": "MCO",
       "lastTech": "John Bedard",
+      "rank": 121
+    },
+    {
+      "tail": "N2029J",
+      "msn": "9054",
+      "type": "Airbus A321",
+      "lastAPU": "2026-10-02",
+      "lastLG": "2026-10-02",
+      "lastBELLY": "2026-12-31",
+      "daysSinceAPU": 90,
+      "apuCount": 8,
+      "lastService": "2026-12-31",
+      "lastLocation": "JFK",
+      "lastTech": "Alex Martinez",
       "rank": 122
     },
     {
@@ -2342,15 +2342,15 @@
     {
       "tail": "N996JL",
       "msn": "8342",
-      "type": "Airbus A320",
+      "type": "Airbus A321",
       "lastAPU": "2026-11-06",
       "lastLG": null,
       "lastBELLY": "2026-12-21",
       "daysSinceAPU": 55,
       "apuCount": 5,
-      "lastService": "2026-12-21",
-      "lastLocation": "MCO",
-      "lastTech": "Jason Salinas",
+      "lastService": "2026-12-31",
+      "lastLocation": "JFK",
+      "lastTech": "Alex Martinez",
       "rank": 168
     },
     {
@@ -3042,15 +3042,15 @@
     {
       "tail": "N965JT",
       "msn": "6512",
-      "type": "Airbus A320",
+      "type": "Airbus A321",
       "lastAPU": "2026-12-17",
       "lastLG": "2026-12-04",
       "lastBELLY": "2026-12-17",
       "daysSinceAPU": 14,
       "apuCount": 3,
-      "lastService": "2026-12-17",
-      "lastLocation": "MCO",
-      "lastTech": "Jason Salinas",
+      "lastService": "2026-12-31",
+      "lastLocation": "JFK",
+      "lastTech": "Alex Martinez",
       "rank": 218
     },
     {
@@ -3237,6 +3237,56 @@
     }
   ],
   "debriefs": [
+    {
+      "tail": "N965JT",
+      "date": "2026-12-31",
+      "name": "Alex Martinez",
+      "location": "JFK",
+      "type": "Airbus A321",
+      "APU": 0.5,
+      "LG": 0,
+      "BELLY": 0
+    },
+    {
+      "tail": "N989JT",
+      "date": "2026-12-31",
+      "name": "Alex Martinez",
+      "location": "JFK",
+      "type": "Airbus A321",
+      "APU": 0.5,
+      "LG": 0,
+      "BELLY": 0
+    },
+    {
+      "tail": "N996JL",
+      "date": "2026-12-31",
+      "name": "Alex Martinez",
+      "location": "JFK",
+      "type": "Airbus A321",
+      "APU": 0.5,
+      "LG": 0,
+      "BELLY": 0
+    },
+    {
+      "tail": "N519JB",
+      "date": "2026-12-31",
+      "name": "Alex Martinez",
+      "location": "JFK",
+      "type": "Airbus A321",
+      "APU": 0,
+      "LG": 0,
+      "BELLY": 0.5
+    },
+    {
+      "tail": "N2029J",
+      "date": "2026-12-31",
+      "name": "Alex Martinez",
+      "location": "JFK",
+      "type": "Airbus A321",
+      "APU": 0,
+      "LG": 0,
+      "BELLY": 1
+    },
     {
       "tail": "N649JB",
       "date": "2026-12-30",

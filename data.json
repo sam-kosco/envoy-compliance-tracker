@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T08:07:42.642023+00:00",
+  "generated": "2027-01-01T09:07:57.222974+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -817,12 +817,12 @@
     },
     {
       "tail": "N274NN",
-      "lastService": "2026-12-28",
+      "lastService": "2026-12-31",
       "lastED1": "2026-12-01",
       "lastED2": "2026-12-09",
-      "lastIHC": "2026-12-28",
+      "lastIHC": "2026-12-31",
       "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastTech": "Anthony Green",
       "ED1": -1,
       "ED2": 37
     },
@@ -1048,12 +1048,12 @@
     },
     {
       "tail": "N299JJ",
-      "lastService": "2026-12-27",
+      "lastService": "2026-12-31",
       "lastED1": "2026-12-12",
       "lastED2": "2026-11-15",
-      "lastIHC": "2026-12-27",
-      "lastLocation": "XNA",
-      "lastTech": "Shaun Neil",
+      "lastIHC": "2026-12-31",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 10,
       "ED2": 13
     },
@@ -1114,12 +1114,12 @@
     },
     {
       "tail": "N306DD",
-      "lastService": "2026-12-28",
+      "lastService": "2026-12-31",
       "lastED1": "2026-12-23",
       "lastED2": "2026-12-23",
-      "lastIHC": "2026-12-28",
-      "lastLocation": "XNA",
-      "lastTech": "Shaun Neil",
+      "lastIHC": "2026-12-31",
+      "lastLocation": "CVG",
+      "lastTech": "Bayleah Vogel",
       "ED1": 21,
       "ED2": 51
     },
@@ -2391,6 +2391,24 @@
       "ED2": 0
     },
     {
+      "tail": "N299JJ",
+      "date": "2026-12-31",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N306DD",
+      "date": "2026-12-31",
+      "name": "Bayleah Vogel",
+      "location": "CVG",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
       "tail": "N761RW",
       "date": "2026-12-31",
       "name": "Anthony Green",
@@ -2401,6 +2419,15 @@
     },
     {
       "tail": "N238NN",
+      "date": "2026-12-31",
+      "name": "Anthony Green",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N274NN",
       "date": "2026-12-31",
       "name": "Anthony Green",
       "location": "DFW",

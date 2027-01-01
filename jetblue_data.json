@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T08:57:35.711613+00:00",
+  "generated": "2027-01-01T10:58:12.814033+00:00",
   "planes": [
     {
       "tail": "N2199J",
@@ -1726,13 +1726,13 @@
     {
       "tail": "N556JB",
       "msn": "1904",
-      "type": "Airbus A320",
+      "type": "Airbus A321",
       "lastAPU": "2026-10-05",
       "lastLG": null,
       "lastBELLY": "2026-10-05",
       "daysSinceAPU": 88,
       "apuCount": 3,
-      "lastService": "2026-10-05",
+      "lastService": "2026-12-31",
       "lastLocation": "JFK",
       "lastTech": "Alex Martinez",
       "rank": 124
@@ -3356,6 +3356,16 @@
       "APU": 0,
       "LG": 0,
       "BELLY": 1
+    },
+    {
+      "tail": "N556JB",
+      "date": "2026-12-31",
+      "name": "Alex Martinez",
+      "location": "JFK",
+      "type": "Airbus A321",
+      "APU": 0,
+      "LG": 0,
+      "BELLY": 0.5
     },
     {
       "tail": "N649JB",

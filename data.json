@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T11:07:33.870547+00:00",
+  "generated": "2027-01-01T13:08:19.218195+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -388,12 +388,12 @@
     },
     {
       "tail": "N235NN",
-      "lastService": "2026-12-24",
+      "lastService": "2026-12-31",
       "lastED1": "2026-12-22",
       "lastED2": "2026-12-22",
-      "lastIHC": "2026-12-24",
-      "lastLocation": "XNA",
-      "lastTech": "Shaun Neil",
+      "lastIHC": "2026-12-31",
+      "lastLocation": "DFW",
+      "lastTech": "Anthony Green",
       "ED1": 20,
       "ED2": 50
     },
@@ -652,12 +652,12 @@
     },
     {
       "tail": "N259NN",
-      "lastService": "2026-12-20",
+      "lastService": "2026-12-31",
       "lastED1": "2026-11-03",
       "lastED2": "2026-10-13",
-      "lastIHC": "2026-12-20",
+      "lastIHC": "2026-12-31",
       "lastLocation": "DFW",
-      "lastTech": "Aunyae Morrison",
+      "lastTech": "Anthony Green",
       "ED1": -29,
       "ED2": -20
     },
@@ -2518,6 +2518,24 @@
     },
     {
       "tail": "N770JM",
+      "date": "2026-12-31",
+      "name": "Anthony Green",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N235NN",
+      "date": "2026-12-31",
+      "name": "Anthony Green",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N259NN",
       "date": "2026-12-31",
       "name": "Anthony Green",
       "location": "DFW",

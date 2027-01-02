@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T06:07:25.477416+00:00",
+  "generated": "2027-01-02T07:07:37.833268+00:00",
   "planes": [
     {
       "tail": "N200NN",
@@ -1114,12 +1114,12 @@
     },
     {
       "tail": "N306DD",
-      "lastService": "2026-12-31",
+      "lastService": "2027-01-01",
       "lastED1": "2026-12-23",
       "lastED2": "2026-12-23",
-      "lastIHC": "2026-12-31",
-      "lastLocation": "CVG",
-      "lastTech": "Bayleah Vogel",
+      "lastIHC": "2027-01-01",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": 20,
       "ED2": 50
     },
@@ -1477,12 +1477,12 @@
     },
     {
       "tail": "N338AS",
-      "lastService": "2026-12-20",
+      "lastService": "2027-01-01",
       "lastED1": "2026-12-02",
       "lastED2": "2026-10-29",
-      "lastIHC": "2026-12-20",
-      "lastLocation": "CVG",
-      "lastTech": "Dvion Davis",
+      "lastIHC": "2027-01-01",
+      "lastLocation": "DFW",
+      "lastTech": "Aunyae Morrison",
       "ED1": -1,
       "ED2": -5
     },
@@ -2212,6 +2212,24 @@
     },
     {
       "tail": "N361JJ",
+      "date": "2027-01-01",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N306DD",
+      "date": "2027-01-01",
+      "name": "Aunyae Morrison",
+      "location": "DFW",
+      "IHC": 1,
+      "ED1": 0,
+      "ED2": 0
+    },
+    {
+      "tail": "N338AS",
       "date": "2027-01-01",
       "name": "Aunyae Morrison",
       "location": "DFW",
